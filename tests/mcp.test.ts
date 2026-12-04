@@ -1,5 +1,6 @@
 // Exercises every MCP tool against a repo that reads and writes this working tree.
-// Run: npm test   (then `git checkout content && git clean -fd content public/wp-content/uploads` to undo the test edits)
+// Run: npm test. It works on a temporary copy of content/, unless IN_TREE=1 (then it edits this
+// working tree, so the result can be built and looked at; undo with git afterwards).
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -9,10 +10,19 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { registerTools, type Bundle } from '../netlify/lib/tools';
 import type { Repo } from '../netlify/lib/github';
 
+import os from 'node:os';
+const bundle0 = JSON.parse(fs.readFileSync('netlify/generated/content.json', 'utf8'));
+if (!process.env.IN_TREE) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'kipseli-test-'));
+  fs.cpSync('content', path.join(tmp, 'content'), { recursive: true });
+  fs.mkdirSync(path.join(tmp, 'public'));
+  process.chdir(tmp);
+}
 const commits: string[] = [];
 const repo: Repo = {
   async read(p) { return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : null; },
   async exists(p) { return fs.existsSync(p); },
+  async list(d) { return fs.readdirSync(d); },
   async transact(message, _author, build) {
     const changes = await build(this.read);
     for (const c of changes) { fs.mkdirSync(path.dirname(c.path), { recursive: true }); fs.writeFileSync(c.path, c.content); }
@@ -22,7 +32,7 @@ const repo: Repo = {
   async recent() { return commits.map((m) => ({ sha: 'test', message: m, author: 'Test', date: '', url: '' })); },
 };
 
-const bundle = JSON.parse(fs.readFileSync('netlify/generated/content.json', 'utf8')) as Bundle;
+const bundle = bundle0 as Bundle;
 const pdf = Buffer.from('%PDF-1.4 test');
 const fakeFetch = (async () => new Response(pdf, { headers: { 'content-type': 'application/pdf', 'content-disposition': `attachment; filename*=UTF-8''${encodeURIComponent('Πράξη Ένταξης τεστ.pdf')}` } })) as any;
 

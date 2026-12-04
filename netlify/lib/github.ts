@@ -8,6 +8,8 @@ export interface Repo {
   /** Text of a file at the branch head, or null when it does not exist. */
   read(path: string): Promise<string | null>;
   exists(path: string): Promise<boolean>;
+  /** File names in a folder at the branch head. */
+  list(dir: string): Promise<string[]>;
   /**
    * Runs `build` against the current head and commits what it returns.
    * If someone else committed in between, it re-reads and runs `build` again.
@@ -60,6 +62,10 @@ export function githubRepo(opts: { token: string; repo: string; branch: string; 
     async exists(p) {
       const r = await gh('GET', `/contents/${enc(p)}?ref=${encodeURIComponent(opts.branch)}`);
       return !!r;
+    },
+    async list(dir) {
+      const r = await gh('GET', `/contents/${enc(dir)}?ref=${encodeURIComponent(opts.branch)}`);
+      return Array.isArray(r) ? r.filter((x: any) => x.type === 'file').map((x: any) => x.name) : [];
     },
     async transact(message, author, build) {
       for (let attempt = 0; ; attempt++) {

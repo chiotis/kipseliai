@@ -8,7 +8,7 @@
     "preview": "astro preview",
     "templates": "python3 scripts/extract_templates.py",
     "staff-key": "node scripts/staff_key.mjs",
-    "test": "tsx tests/github.test.ts && tsx tests/mcp.test.ts"
+    "test": "node scripts/build_bundle.mjs && tsx tests/github.test.ts && tsx tests/mcp.test.ts"
   },
   "engines": {
     "node": ">=22"

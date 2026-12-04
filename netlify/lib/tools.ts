@@ -141,9 +141,10 @@ export function registerTools(server: McpServer, ctx: Ctx) {
     const wantHome = a.home_position != null ? true : a.show_on_home;
     if (wantHome === undefined) return out;
     const others: Program[] = [];
-    for (const b of bundle.programs) {
-      if (b.slug === p.slug) continue;
-      const t = await read(programPath(b.slug));
+    const slugs = (await repo.list('content/programs')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
+    for (const slug of slugs) {
+      if (slug === p.slug) continue;
+      const t = await read(programPath(slug));
       if (t) others.push(JSON.parse(t));
     }
     const listed = others.filter((x) => x.home_order != null).sort((x, y) => x.home_order! - y.home_order!);
