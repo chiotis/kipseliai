@@ -378,6 +378,14 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
     if id_box:
         for label, value in heading_pairs(id_box):
             identity[PROJECT_IDENTITY[label]] = value
+    gallery = []
+    for img in root.select(".elementor-widget-image-carousel img"):
+        a = img.find_parent("a", href=True)
+        gallery.append({
+            "src": unquote(img.get("src") or ""),
+            "full": unquote(a["href"]) if a else None,
+            "alt": img.get("alt") or "",
+        })
     phys = el(root, "cc2a7c5")
     purpose = el(root, "af7ae75")
     return {
@@ -389,6 +397,7 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
         "stages": stages,
         "maturation_checks": checks,
         "documents": docs,
+        "gallery": gallery,
         "identity": {**identity, "budget_eur": parse_budget(identity["budget"])},
         "physical_object_html": clean_html(phys.select_one(".elementor-widget-container") or phys) if phys else "",
         "purpose_html": clean_html(purpose.select_one(".elementor-widget-container") or purpose) if purpose else "",
@@ -455,8 +464,22 @@ def asset_dest(url: str) -> Path:
     return PUBLIC / unquote(urlparse(url).path).lstrip("/")
 
 
+# Files Elementor loads on demand from JavaScript, so they never appear in the HTML.
+EXTRA_ASSETS = [
+    f"{BASE}/wp-content/plugins/elementor/assets/js/chunks/{n}.min.js"
+    for n in ("background-slideshow", "background-video", "text-editor", "image-carousel",
+              "lightbox-lightbox", "accordion", "counter", "video", "toggle", "tabs")
+] + [
+    f"{BASE}/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js",
+    f"{BASE}/wp-content/plugins/elementor/assets/lib/dialog/dialog.min.js",
+    f"{BASE}/wp-content/plugins/elementor/assets/lib/share-link/share-link.min.js",
+    f"{BASE}/wp-content/plugins/elementor/assets/css/conditionals/dialog.min.css",
+    f"{BASE}/wp-content/plugins/elementor/assets/css/conditionals/lightbox.min.css",
+]
+
+
 def fetch_assets(pages) -> None:
-    todo: set[str] = set()
+    todo: set[str] = set(EXTRA_ASSETS)
     for h in pages:
         todo |= {m.group(1) for m in ASSET_RE.finditer(h)}
         for m in SRCSET_RE.finditer(h):
