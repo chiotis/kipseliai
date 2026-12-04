@@ -140,7 +140,7 @@ export function renderProject(e: Project): string {
   const prog = e.program ? content().programs.find((p) => p.slug === e.program) : undefined;
   if (prog) {
     const a = byId(root, 'ef698df').find('.elementor-post__title a').first();
-    a.attr('href', url('program', prog.slug)).text(prog.title);
+    a.attr('href', url('program', prog.slug)).text(`\n\t\t\t\t${prog.title}\t\t\t`);
     byId(root, 'ef698df').find('article').first().find('*').addBack().each((_, n: any) => {
       const c = $(n).attr('class'); if (c) $(n).attr('class', c.replace(/\bpost-\d+/, `post-${prog.id}`));
     });
@@ -189,6 +189,11 @@ export function renderProject(e: Project): string {
   setText(root, 'de9c74a', id.budget_eur != null ? euro(id.budget_eur) : (id.budget || euro(0)));
   if (id.timeline) setText(root, '4c6ccd6', id.timeline); else byId(root, '4c6ccd6').remove();
   if (e.purpose_html.trim()) setHtml(root, 'af7ae75', e.purpose_html); else byId(root, 'af7ae75').remove();
+  // "Το Στίγμα" and "Το Επόμενο Βήμα"
+  const status = (e.status_html || '').trim(), next = (e.next_step_html || '').trim();
+  if (status) setHtml(root, 'd41f5ed', status); else byId(root, 'b3d9d1c').remove();
+  if (next) setHtml(root, '191facd', next); else byId(root, 'e39c772').remove();
+  keep(root, '251947f', !!(status && next));
   return out($);
 }
 
@@ -205,9 +210,9 @@ export function renderTheatre(t: Theatre): string {
   fillHead($, t.title, url('theatre', t.slug));
   root.find('[data-id="6f3df54"] .elementor-heading-title').first().text(t.title);
   for (const [k, [yes, no]] of Object.entries(GLANCE)) either(root, yes, no, (t.at_a_glance as any)[k]);
-  if (t.status_html.trim()) setHtml(root, 'f1ec8bc', t.status_html); else { byId(root, 'f1ec8bc').remove(); byId(root, '8bbebdd').remove(); }
+  if (t.status_html.trim()) setHtml(root, 'f1ec8bc', t.status_html); else byId(root, 'bdb5acb').remove();
   if (t.next_step_html.trim()) setHtml(root, '787d70a', t.next_step_html);
-  else for (const i of ['383b0b3', '787d70a', 'b4c8029']) byId(root, i).remove();
+  else for (const i of ['f8f1092', '8d63b55', '383b0b3', '787d70a', 'b4c8029']) byId(root, i).remove();
   setHref(root, '1b953be', t.more_info_url);
   return out($);
 }

@@ -118,18 +118,11 @@ KEEP_ATTRS = {"href", "src", "alt", "target", "colspan", "rowspan"}
 
 
 def clean_html(el: Tag) -> str:
-    """Rich text without Elementor/Word clutter: no spans, classes or styles."""
-    el = BeautifulSoup(str(el), "lxml").find(el.name)
-    for t in el.find_all(True):
-        t.attrs = {k: v for k, v in t.attrs.items() if k in KEEP_ATTRS}
-        if t.has_attr("href"):
-            t["href"] = unquote(t["href"])
-    for t in el.find_all(["span", "font"]):
-        t.unwrap()
+    """Rich text exactly as WordPress printed it, with links to the site made site-relative.
+    (Kept verbatim, Word-paste spans included, so the copy renders identically.)"""
     html = el.decode_contents()
-    html = re.sub(r"<p>(\s|&nbsp;| )*</p>", "", html)
-    html = re.sub(r"[ \t]+\n", "\n", html)
-    return html.strip()
+    html = html.replace(BASE + "/", "/")
+    return html
 
 
 def text_of(el: Tag | None) -> str:

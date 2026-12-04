@@ -9,8 +9,8 @@
     "restoration_studies": true,
     "restoration_works": true
   },
-  "status_html": "Έχει ολοκληρωθεί η Α΄ φάση της αποκατάστασής του.",
-  "next_step_html": "Ανάθεση μελέτης για τη Β΄ φάση αποκατάστασης του θεάτρου και ένταξή της σε χρηματοδοτικό πρόγραμμα.",
+  "status_html": "\n<span data-sheets-root=\"1\">Έχει ολοκληρωθεί η Α΄ φάση της αποκατάστασής του.</span> ",
+  "next_step_html": "\n<span data-sheets-root=\"1\">Ανάθεση μελέτης για τη Β΄ φάση αποκατάστασης του θεάτρου και ένταξή της σε χρηματοδοτικό πρόγραμμα.</span> ",
   "more_info_url": "https://diazoma.gr/theaters/αρχαίο-θέατρο-αιγείρας/",
   "wp": {
     "id": 1288,

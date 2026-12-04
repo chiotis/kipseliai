@@ -9,8 +9,8 @@
     "restoration_studies": false,
     "restoration_works": false
   },
-  "status_html": "Η ανασκαφική έρευνα στο χώρο δεν έχει ολοκληρωθεί.",
-  "next_step_html": "Εξεύρεση πόρων μέσω Προγραμματικής Σύμβασης για τη συνέχιση των εργασιών.",
+  "status_html": "\n<span data-sheets-root=\"1\">Η ανασκαφική έρευνα στο χώρο δεν έχει ολοκληρωθεί.</span> ",
+  "next_step_html": "\n<span data-sheets-root=\"1\">Εξεύρεση πόρων μέσω Προγραμματικής Σύμβασης για τη συνέχιση των εργασιών.</span> ",
   "more_info_url": "https://diazoma.gr/theaters/archaio-theatro-avdiron/",
   "wp": {
     "id": 1347,

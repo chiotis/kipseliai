@@ -25,7 +25,7 @@ export interface Project {
   maturation_checks: Record<'physical_object' | 'final_beneficiary' | 'implementing_body' | 'budget' | 'timeline' | 'study', boolean | null>;
   documents: Link[]; gallery: { src: string; full: string | null; alt: string }[];
   identity: { funding_programme: string; final_beneficiary: string; implementing_body: string; budget: string; timeline: string; budget_eur: number | null };
-  physical_object_html: string; purpose_html: string;
+  physical_object_html: string; purpose_html: string; status_html?: string; next_step_html?: string;
   wp: { id: number; link: string; date: string; modified: string; categories: number[]; money: number[] };
 }
 export interface Theatre {
