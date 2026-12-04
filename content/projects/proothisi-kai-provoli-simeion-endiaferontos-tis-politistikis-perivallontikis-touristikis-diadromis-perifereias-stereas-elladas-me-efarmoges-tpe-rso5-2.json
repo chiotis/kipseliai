@@ -28,15 +28,17 @@
   ],
   "gallery": [],
   "identity": {
-    "funding_programme": "Τελικός Δικαιούχος:",
+    "funding_programme": "",
     "final_beneficiary": "",
-    "implementing_body": "Προϋπολογισμός Έργου:",
-    "budget": "",
-    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
-    "budget_eur": null
+    "implementing_body": "",
+    "budget": "€220,000.00",
+    "timeline": "",
+    "budget_eur": 220000.0
   },
   "physical_object_html": "<p>Η δράση αφορά στη δημιουργία ψηφιακής δημόσιας υποδομής (εξοπλισμός και λογισμικό ΤΠΕ τοπικού χαρακτήρα) για την προώθηση, οργάνωση και υποστήριξη μιας βιωματικής εξερεύνησης στο πλαίσιο της Στρατηγικής Ολοκληρωμένης Χωρικής Επένδυσης (ΟΧΕ), με τίτλο «Πολιτιστική, Περιβαλλοντική, Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας». Πρόκειται για δράση που αφορά την ανάδειξη των πόλων της Διαδρομής στοχεύοντας στην παροχή περισσότερων και βελτιωμένων ποιοτικών υπηρεσιών, έτσι ώστε να καταστούν πιο ελκυστικοί για τους επισκέπτες.</p>",
   "purpose_html": "",
+  "status_html": "",
+  "next_step_html": "",
   "wp": {
     "id": 1237,
     "link": "https://kipseli.eu/ergo/proothisi-kai-provoli-simeion-endiaferontos-tis-politistikis-perivallontikis-touristikis-diadromis-perifereias-stereas-elladas-me-efarmoges-tpe-rso5-2/",

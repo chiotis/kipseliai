@@ -22,15 +22,17 @@
   "documents": [],
   "gallery": [],
   "identity": {
-    "funding_programme": "Τελικός Δικαιούχος:",
+    "funding_programme": "",
     "final_beneficiary": "",
-    "implementing_body": "Προϋπολογισμός Έργου:",
-    "budget": "",
-    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
-    "budget_eur": null
+    "implementing_body": "",
+    "budget": "€0.00",
+    "timeline": "",
+    "budget_eur": 0.0
   },
   "physical_object_html": "<p>Προκήρυξη διεθνούς διαγωνισμού για την εγκατάσταση επενδυτή δημιουργίας καθετοποιημένης μονάδας παραγωγής υποπροϊόντων εκ του κοιτάσματος 100 εκατ. τόνων Ζεολίθου στα Πετρωτά του Βορείου Έβρου.</p>",
   "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "status_html": "",
+  "next_step_html": "",
   "wp": {
     "id": 706,
     "link": "https://kipseli.eu/ergo/zeolithos/",

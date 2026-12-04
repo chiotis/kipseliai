@@ -22,15 +22,17 @@
   "documents": [],
   "gallery": [],
   "identity": {
-    "funding_programme": "Τελικός Δικαιούχος:",
+    "funding_programme": "",
     "final_beneficiary": "",
-    "implementing_body": "Προϋπολογισμός Έργου:",
-    "budget": "",
-    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
-    "budget_eur": null
+    "implementing_body": "",
+    "budget": "€0.00",
+    "timeline": "",
+    "budget_eur": 0.0
   },
   "physical_object_html": "<ul>\n<li>Απολιθωμένο Δάσος Τυχερού, προϋπολογισμός 2.000.000 (Πράσινο Ταμείο)</li>\n<li> Διαδρομές μουσείων Έβρου, προϋπολογισμός 30.000 (Υπουργείο Πολιτισμού)</li>\n</ul>\n<p>Συντάσσονται οι μελέτες και τα τεχνικά δελτία.</p>\n<p>Χρηματοδότηση από πράσινο ταμείο.</p>\n\n<ul>\n<li>Οργάνωση τελωνείου στη Σαμοθράκη για την είσοδο επισκεπτών στη χώρα μας, δια θαλάσσης μέσω σκαφών αναψυχής κλπ</li>\n</ul>\n<p>Υπουργείο Οικονομικών</p>",
   "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "status_html": "",
+  "next_step_html": "",
   "wp": {
     "id": 708,
     "link": "https://kipseli.eu/ergo/nea-erga-parakolouthisi-apo-gianni-laskaraki/",

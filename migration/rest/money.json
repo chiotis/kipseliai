@@ -1,0 +1,154 @@
+[
+  {
+    "id": 47,
+    "count": 11,
+    "description": "",
+    "name": "«Ανατολική Μακεδονία - Θράκη» 2021-2027",
+    "slug": "anatoliki-makedonia-thraki-2021-2027",
+    "parent": 0
+  },
+  {
+    "id": 59,
+    "count": 1,
+    "description": "",
+    "name": "ΒΑΑ ΑΡΤΑΣ",
+    "slug": "vaa-artas",
+    "parent": 0
+  },
+  {
+    "id": 76,
+    "count": 1,
+    "description": "",
+    "name": "ΒΑΑ Ηγουμενίτσας",
+    "slug": "vaa-igoumenitsas",
+    "parent": 0
+  },
+  {
+    "id": 77,
+    "count": 0,
+    "description": "",
+    "name": "ΒΑΑ Ιωαννίνων",
+    "slug": "vaa-ioanninon",
+    "parent": 0
+  },
+  {
+    "id": 78,
+    "count": 1,
+    "description": "",
+    "name": "ΒΑΑ Κέρκυρας",
+    "slug": "vaa-kerkyras",
+    "parent": 0
+  },
+  {
+    "id": 57,
+    "count": 0,
+    "description": "",
+    "name": "ΒΑΑ ΠΡΕΒΕΖΑΣ",
+    "slug": "vaa-prevezas",
+    "parent": 0
+  },
+  {
+    "id": 43,
+    "count": 2,
+    "description": "",
+    "name": "ΔΩΡΕΑΝ",
+    "slug": "dorean",
+    "parent": 0
+  },
+  {
+    "id": 46,
+    "count": 1,
+    "description": "",
+    "name": "Ελλάδα 2.0 - Εθνικό Σχέδιο Ανάκαμψης και Ανθεκτικότητας",
+    "slug": "ellada-2-0-ethniko-schedio-anakampsis-kai-anthektikotitas",
+    "parent": 0
+  },
+  {
+    "id": 66,
+    "count": 1,
+    "description": "",
+    "name": "ΟΧΕ - ΒΑΑ των Δήμων Λεβαδέων Θηβαίων και Αλιάρτου Θεσπιέων",
+    "slug": "vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon",
+    "parent": 0
+  },
+  {
+    "id": 64,
+    "count": 1,
+    "description": "",
+    "name": "ΟΧΕ Δήμου Σικυωνίων - Δήμου Ξυλοκάστρου – Ευρωστίνης",
+    "slug": "oche-dimou-sikyonion-dimou-xylokastrou-evrostinis",
+    "parent": 0
+  },
+  {
+    "id": 54,
+    "count": 7,
+    "description": "",
+    "name": "ΟΧΕ ΗΠΕΙΡΟΥ",
+    "slug": "oche-ipeirou",
+    "parent": 0
+  },
+  {
+    "id": 81,
+    "count": 0,
+    "description": "",
+    "name": "ΟΧΕ ΘΕΣΣΑΛΙΑΣ",
+    "slug": "oche-thessalias",
+    "parent": 0
+  },
+  {
+    "id": 52,
+    "count": 3,
+    "description": "",
+    "name": "ΟΧΕ Πολιτισμού Αττικής",
+    "slug": "oche-politismou-attikis",
+    "parent": 0
+  },
+  {
+    "id": 51,
+    "count": 1,
+    "description": "",
+    "name": "ΠεΠ «ΣΤΕΡΕΑ ΕΛΛΑΔΑ 2021-2027»",
+    "slug": "pep-sterea-ellada-2021-2027",
+    "parent": 0
+  },
+  {
+    "id": 49,
+    "count": 1,
+    "description": "",
+    "name": "Πολιτιστική - Περιβαλλοντική - Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας (OXE ΟΙΔΙΠΟΥΣ)",
+    "slug": "politistiki-perivallontiki-touristiki-diadromi-perifereias-stereas-elladas",
+    "parent": 0
+  },
+  {
+    "id": 44,
+    "count": 1,
+    "description": "",
+    "name": "Πράσινο Ταμείο",
+    "slug": "prasino-tameio",
+    "parent": 0
+  },
+  {
+    "id": 42,
+    "count": 1,
+    "description": "",
+    "name": "ΠΡΟΓΡΑΜΜΑ “ΨΗΦΙΑΚΟΣ ΜΕΤΑΣΧΗΜΑΤΙΣΜΟΣ”",
+    "slug": "programma-psifiakos-metaschimatismos",
+    "parent": 0
+  },
+  {
+    "id": 38,
+    "count": 2,
+    "description": "",
+    "name": "ΧΟΡΗΓΙΑ",
+    "slug": "chorigia",
+    "parent": 0
+  },
+  {
+    "id": 41,
+    "count": 1,
+    "description": "",
+    "name": "Χρηστή Διακυβέρνηση",
+    "slug": "eea-grants",
+    "parent": 0
+  }
+]

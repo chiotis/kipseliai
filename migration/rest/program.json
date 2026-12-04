@@ -1,0 +1,336 @@
+[
+  {
+    "id": 1263,
+    "date": "2026-01-13T12:26:13",
+    "modified": "2026-01-13T12:29:40",
+    "slug": "oche-morea-peloponnisou",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/oche-morea-peloponnisou/",
+    "title": {
+      "rendered": "ΟΧΕ ΜΟΡΕΑ &#8211; ΠΕΛΟΠΟΝΝΗΣΟΥ"
+    },
+    "categories": [
+      3
+    ],
+    "tags": []
+  },
+  {
+    "id": 254,
+    "date": "2024-10-21T12:48:07",
+    "modified": "2026-02-10T13:38:08",
+    "slug": "politistiki-diadromi-archaion-theatron-ipeirou",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/",
+    "title": {
+      "rendered": "Διαδρομή στα Αρχαία Θέατρα, στη Φύση και στον Πολιτισμό στην Ήπειρο"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      22
+    ]
+  },
+  {
+    "id": 251,
+    "date": "2024-10-21T12:44:53",
+    "modified": "2026-02-10T14:22:55",
+    "slug": "trilogia-tis-attikis-athina-elefsina-lavrio",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/trilogia-tis-attikis-athina-elefsina-lavrio/",
+    "title": {
+      "rendered": "Τριλογία της Αττικής : Αθήνα &#8211; Ελευσίνα &#8211; Λαύριο"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      53
+    ]
+  },
+  {
+    "id": 252,
+    "date": "2024-10-21T12:45:20",
+    "modified": "2025-10-21T09:14:26",
+    "slug": "evia-meta",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/evia-meta/",
+    "title": {
+      "rendered": "Εύβοια Μετά"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      69
+    ]
+  },
+  {
+    "id": 250,
+    "date": "2024-10-21T12:44:32",
+    "modified": "2025-05-26T13:47:49",
+    "slug": "evros-meta",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/evros-meta/",
+    "title": {
+      "rendered": "ΕΒΡΟΣ ΜΕΤΑ"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      25
+    ]
+  },
+  {
+    "id": 253,
+    "date": "2024-10-21T12:45:40",
+    "modified": "2026-02-10T13:52:52",
+    "slug": "diadromi-fysis-kai-politismou-stereas-elladas-oidipous",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+    "title": {
+      "rendered": "Διαδρομή Φύσης και Πολιτισμού Στερεάς Ελλάδας &#8220;ΟΙΔΙΠΟΥΣ&#8221;"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      50
+    ]
+  },
+  {
+    "id": 249,
+    "date": "2024-10-21T12:44:16",
+    "modified": "2026-02-10T14:19:18",
+    "slug": "via-egnatia",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/via-egnatia/",
+    "title": {
+      "rendered": "Πολιτιστική διαδρομή της Εγνατίας Οδού (Via Egnatia)"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      21
+    ]
+  },
+  {
+    "id": 248,
+    "date": "2024-10-21T12:43:47",
+    "modified": "2026-02-10T13:41:35",
+    "slug": "diadromi-fysis-kai-politismou-aitoloakarnanias",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-aitoloakarnanias/",
+    "title": {
+      "rendered": "Διαδρομή Φύσης και Πολιτισμού Αιτωλοακαρνανίας"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      70
+    ]
+  },
+  {
+    "id": 246,
+    "date": "2024-10-21T12:42:58",
+    "modified": "2026-02-03T14:10:07",
+    "slug": "emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+    "title": {
+      "rendered": "O.X.E. Εμβληματικών Διαδρομών / Περιβάλλον και Πολιτισμός της Περιφέρειας Κρήτης"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      75
+    ]
+  },
+  {
+    "id": 244,
+    "date": "2024-10-21T12:42:06",
+    "modified": "2026-01-13T12:19:34",
+    "slug": "dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+    "title": {
+      "rendered": "O.X.E. Λιμνών και Ποταμών Δυτικής Μακεδονίας"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      71
+    ]
+  },
+  {
+    "id": 242,
+    "date": "2024-10-21T12:21:54",
+    "modified": "2025-04-26T13:01:49",
+    "slug": "dimou-sikyonion-dimou-xylokastrou",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/dimou-sikyonion-dimou-xylokastrou/",
+    "title": {
+      "rendered": "Ο.Χ.Ε. Δήμου Σικυωνίων &#8211; Δήμου Ξυλοκάστρου – Ευρωστίνης"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      65
+    ]
+  },
+  {
+    "id": 1069,
+    "date": "2025-04-28T12:09:30",
+    "modified": "2026-02-10T13:45:22",
+    "slug": "oche-thessalias",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/oche-thessalias/",
+    "title": {
+      "rendered": "Ο.Χ.Ε. Θεσσαλίας"
+    },
+    "categories": [
+      3
+    ],
+    "tags": []
+  },
+  {
+    "id": 804,
+    "date": "2025-03-17T13:53:39",
+    "modified": "2026-01-13T12:31:36",
+    "slug": "oche-dimou-megalopolis",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/oche-dimou-megalopolis/",
+    "title": {
+      "rendered": "Ο.Χ.Ε. Δήμου Μεγαλόπολης"
+    },
+    "categories": [
+      3
+    ],
+    "tags": []
+  },
+  {
+    "id": 1021,
+    "date": "2025-04-25T23:07:50",
+    "modified": "2025-04-26T13:02:35",
+    "slug": "vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon/",
+    "title": {
+      "rendered": "Β.Α.Α. των Δήμων Λεβαδέων, Θηβαίων και Αλιάρτου Θεσπιέων"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      67
+    ]
+  },
+  {
+    "id": 267,
+    "date": "2024-10-21T12:52:03",
+    "modified": "2025-04-29T14:12:18",
+    "slug": "arta",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/arta/",
+    "title": {
+      "rendered": "Β.Α.Α. &#8216;Αρτας"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      45
+    ]
+  },
+  {
+    "id": 266,
+    "date": "2024-10-21T12:51:45",
+    "modified": "2026-02-10T14:34:10",
+    "slug": "ioannina",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/ioannina/",
+    "title": {
+      "rendered": "Β.Α.Α. Ιωαννίνων"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      72
+    ]
+  },
+  {
+    "id": 265,
+    "date": "2024-10-21T12:51:27",
+    "modified": "2025-05-13T10:04:20",
+    "slug": "preveza",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/preveza/",
+    "title": {
+      "rendered": "Β.Α.Α. Πρέβεζας"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      58
+    ]
+  },
+  {
+    "id": 264,
+    "date": "2024-10-21T12:51:12",
+    "modified": "2025-04-26T13:02:54",
+    "slug": "igoumenitsa",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/igoumenitsa/",
+    "title": {
+      "rendered": "Β.Α.Α. Ηγουμενίτσας"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      73
+    ]
+  },
+  {
+    "id": 257,
+    "date": "2024-10-21T12:49:32",
+    "modified": "2025-05-13T10:10:53",
+    "slug": "kerkyra",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/kerkyra/",
+    "title": {
+      "rendered": "Β.Α.Α. Κέρκυρας"
+    },
+    "categories": [
+      5
+    ],
+    "tags": [
+      56
+    ]
+  },
+  {
+    "id": 256,
+    "date": "2024-10-21T12:49:12",
+    "modified": "2026-02-25T10:42:58",
+    "slug": "mesolongi-xiromero",
+    "status": "publish",
+    "link": "https://kipseli.eu/program/mesolongi-xiromero/",
+    "title": {
+      "rendered": "Ο.Χ.Ε. Μεσολογγιου &#8211; Ξηρομεριου"
+    },
+    "categories": [
+      3
+    ],
+    "tags": [
+      74
+    ]
+  }
+]

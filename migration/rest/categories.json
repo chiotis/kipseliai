@@ -1,0 +1,121 @@
+[
+  {
+    "id": 3,
+    "count": 47,
+    "name": "O.Χ.Ε.",
+    "slug": "oxe",
+    "parent": 0
+  },
+  {
+    "id": 5,
+    "count": 11,
+    "name": "Β.Α.Α.",
+    "slug": "baa",
+    "parent": 0
+  },
+  {
+    "id": 37,
+    "count": 9,
+    "name": "Εβρος- NET",
+    "slug": "evros-net",
+    "parent": 30
+  },
+  {
+    "id": 55,
+    "count": 12,
+    "name": "Ενέργεια",
+    "slug": "energeia",
+    "parent": 0
+  },
+  {
+    "id": 30,
+    "count": 0,
+    "name": "Κα;τηγορία έργου",
+    "slug": "katigoria-ergou",
+    "parent": 0
+  },
+  {
+    "id": 26,
+    "count": 0,
+    "name": "Κατάσταση Δελτίου",
+    "slug": "katastasi-deltiou",
+    "parent": 0
+  },
+  {
+    "id": 1,
+    "count": 0,
+    "name": "Νέα",
+    "slug": "news",
+    "parent": 0
+  },
+  {
+    "id": 35,
+    "count": 5,
+    "name": "Νέα Έργα",
+    "slug": "nea-erga",
+    "parent": 30
+  },
+  {
+    "id": 27,
+    "count": 23,
+    "name": "Ολοκληρωμένο Δελτίο",
+    "slug": "olokliromeno",
+    "parent": 26
+  },
+  {
+    "id": 39,
+    "count": 2,
+    "name": "Ολοκληρωμένο Έργο",
+    "slug": "olokliromeno-ergo",
+    "parent": 26
+  },
+  {
+    "id": 32,
+    "count": 1,
+    "name": "Παιδεία",
+    "slug": "paideia",
+    "parent": 30
+  },
+  {
+    "id": 29,
+    "count": 40,
+    "name": "Περιγραφή",
+    "slug": "perigrafi",
+    "parent": 26
+  },
+  {
+    "id": 31,
+    "count": 5,
+    "name": "Πολιτισμός",
+    "slug": "politismos",
+    "parent": 30
+  },
+  {
+    "id": 28,
+    "count": 2,
+    "name": "Πρόπλασμα Τεχνικού Δελτίου",
+    "slug": "proplasma-technikou-deltiou",
+    "parent": 26
+  },
+  {
+    "id": 80,
+    "count": 2,
+    "name": "Πρωτογενής Παραγωγή",
+    "slug": "protogenis-paragogi",
+    "parent": 0
+  },
+  {
+    "id": 34,
+    "count": 1,
+    "name": "Πρωτογενής Τομέας",
+    "slug": "protogenis-tomeas",
+    "parent": 30
+  },
+  {
+    "id": 33,
+    "count": 10,
+    "name": "Υγεία",
+    "slug": "ygeia",
+    "parent": 30
+  }
+]
