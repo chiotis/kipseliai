@@ -1,0 +1,44 @@
+{
+  "id": 1000,
+  "slug": "antikatastasi-ton-ochimaton-ton-dimon-didymoteichou-soufliou-kai-samothrakis-me-ilektrika",
+  "title": "Αντικατάσταση των Οχημάτων των Δήμων Διδυμοτείχου, Σουφλίου και Σαμοθράκης με Ηλεκτρικά",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Προτείνεται η αντικατάσταση των οχημάτων των Δήμων Διδυμοτείχου, Σουφλίου και Σαμοθράκης, με αντίστοιχα ηλεκτρικά και προμήθεια σταθμών φόρτισης, ώστε να μειωθεί το ενεργειακό και ανθρακικό τους αποτύπωμα, ως πιο αποδοτικά, ειδικά εφόσον η φόρτισή τους γίνεται από ενέργεια που θα προκύπτει από ΑΠΕ.</p>",
+  "purpose_html": "<p>Σκοπιμότητα Προτείνεται η εν λόγω αντικατάσταση, αποσκοπώντας στη μείωση του ανθρακικού αποτυπώματος των οχημάτων που χρησιμοποιούνται για την εύρυθμη λειτουργία του Δήμου. Η απομείωση αυτή θα έχει σημαντικότερο αποτέλσμα εφόσον η φόρτιση των οχημάτων γίνεται με ρεύμα προερχόμενο από ΑΠΕ. Ωφελούμενοι Ως δυνητικά ωφελούμενοι, λογίζονται οι δημότες του κάθε Δήμου, αφού στόχος της δράσης, θα είναι η σταδιακή μετάβαση στην ηλεκτροκίνηση, αναζητώντας ένα πιο πράσινο μοντέλο μεταφορών.</p>",
+  "wp": {
+    "id": 1000,
+    "link": "https://kipseli.eu/ergo/antikatastasi-ton-ochimaton-ton-dimon-didymoteichou-soufliou-kai-samothrakis-me-ilektrika/",
+    "date": "2025-04-25T20:23:27",
+    "modified": "2025-06-03T08:05:41",
+    "categories": [
+      55,
+      29
+    ],
+    "money": []
+  }
+}

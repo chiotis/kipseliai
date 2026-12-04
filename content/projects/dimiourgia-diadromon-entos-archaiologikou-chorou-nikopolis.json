@@ -1,0 +1,54 @@
+{
+  "id": 689,
+  "slug": "dimiourgia-diadromon-entos-archaiologikou-chorou-nikopolis",
+  "title": "Δημιουργία διαδρομών εντός αρχαιολογικού χώρου Νικόπολης",
+  "program": "politistiki-diadromi-archaion-theatron-ipeirou",
+  "funding_programme_terms": [
+    "ΟΧΕ ΗΠΕΙΡΟΥ"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
+    "final_beneficiary": "ΕΦΑ Πρέβεζας",
+    "implementing_body": "ΕΦΑ Πρέβεζας",
+    "budget": "€500,000.00",
+    "timeline": "2024-2026",
+    "budget_eur": 500000.0
+  },
+  "physical_object_html": "<p>Δημιουργία Διαδρομών εντός του Αρχαιολογικού χώρου και ανάδειξη και ενοποίηση των σημαντικών μνημείων. Οι διαδρομές θα πρέπει να έχουν υψηλές προδιαγραφές προσβασιμότητας και αισθητικής με βάση τα διεθνή πρότυπα.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 689,
+    "link": "https://kipseli.eu/ergo/dimiourgia-diadromon-entos-archaiologikou-chorou-nikopolis/",
+    "date": "2025-02-18T11:29:14",
+    "modified": "2026-01-27T11:39:05",
+    "categories": [
+      3,
+      27
+    ],
+    "money": [
+      54
+    ]
+  }
+}

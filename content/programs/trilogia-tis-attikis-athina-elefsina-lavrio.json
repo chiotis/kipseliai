@@ -1,0 +1,97 @@
+{
+  "id": 251,
+  "slug": "trilogia-tis-attikis-athina-elefsina-lavrio",
+  "title": "Τριλογία της Αττικής : Αθήνα – Ελευσίνα – Λαύριο",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "<p>Η Τριλογία της Αττικής είναι μια δυναμική πρωτοβουλία που αναπτύσσουν το τελευταίο διάστημα όλοι οι αρμόδιοι φορείς και το «ΔΙΑΖΩΜΑ», με στόχο τον σχεδιασμό και την υλοποίηση ενός καινοτόμου προγράμματος Ολοκληρωμένης Χωρικής Επένδυσης για την Αττική, με τίτλο: «Η Τριλογία της Αττικής». Τα αρχαιολογικά πάρκα της Ελευσίνας και του Θορικού (Λαυρίου) σε συνδυασμό με τα κύρια μνημεία και μουσεία της Αθήνας (Ακρόπολη, Μουσείο Ακρόπολης, Αγορά, Πνύκα, Διονυσιακό θέατρο, στοά Ευμένους, Ηρώδειο, Αρχαιολογικό Μουσείο) αποτελούν μια ενότητα που αναδεικνύει τις βασικές πτυχές της αρχαίας Αθήνας: η Ελευσίνα (Τελεστήριο) και η Ιερά Οδός αναδεικνύουν τη μυθική, θεολογική, μυητική διάσταση, τα μνημεία της Αθήνας την πολιτική, δημοκρατική και πολιτιστική διάσταση και το Λαύριο, με τα ορυχεία αργύρου, την τεχνολογική και οικονομική διάσταση που χρηματοδότησε τα μεγάλα μνημεία, την πολιτική και στρατιωτική ισχύ της Αθηναϊκής Δημοκρατίας. Το πρόγραμμα θα στοχεύει στην ποιοτική αναβάθμιση του τουριστικού προϊόντος, στη διάχυση των επισκεπτών και στην μετατροπή της Αθήνας από πέρασμα σε προορισμό.</p>",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Πρόσκληση_ΟΧΕ-Πολιτισμού_ΑΤΤΙΚΗ-2021-2027-1906_23072024_6Ι9Γ7Λ7-ΧΜ4.pdf",
+          "file": "/wp-content/uploads/2024/10/Πρόσκληση_ΟΧΕ-Πολιτισμού_ΑΤΤΙΚΗ-2021-2027-1906_23072024_6Ι9Γ7Λ7-ΧΜ4.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://oxe-attica-culture.espa2127.gr/",
+          "file": null
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/1.ohe-politismoy-attikis_entypo-ypobolis_01.2025.pdf",
+          "file": "/wp-content/uploads/2024/10/1.ohe-politismoy-attikis_entypo-ypobolis_01.2025.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΑΠΟΦ_ΕΓΚΡΙΣΗΣ_ΟΧΕ_ΠΟΛΤΙΣΜΟΥ_1636_19062025_ΨΔΟΗ7Λ7-Ι6Ι.pdf",
+          "file": "/wp-content/uploads/2024/10/ΑΠΟΦ_ΕΓΚΡΙΣΗΣ_ΟΧΕ_ΠΟΛΤΙΣΜΟΥ_1636_19062025_ΨΔΟΗ7Λ7-Ι6Ι.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "pending",
+      "note": null,
+      "links": []
+    }
+  ],
+  "projects": [
+    "dimiourgia-cluster-epicheiriseon-gia-tin-ypostirixi-enos-topikou-symfonou-poiotitas",
+    "kainotomes-psifiakes-draseis-tis-o-ch-e-politismou-attikis",
+    "attiki-trilogia-paremvaseis-sto-plaisio-tis-viosimis-kinitikotitas"
+  ],
+  "wp": {
+    "id": 251,
+    "link": "https://kipseli.eu/program/trilogia-tis-attikis-athina-elefsina-lavrio/",
+    "date": "2024-10-21T12:44:53",
+    "modified": "2026-02-10T14:22:55",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": 2
+}

@@ -1,0 +1,44 @@
+{
+  "id": 708,
+  "slug": "nea-erga-parakolouthisi-apo-gianni-laskaraki",
+  "title": "Νέα Έργα- παρακολούθηση από Γιάννη Λασκαράκη",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<ul>\n<li>Απολιθωμένο Δάσος Τυχερού, προϋπολογισμός 2.000.000 (Πράσινο Ταμείο)</li>\n<li> Διαδρομές μουσείων Έβρου, προϋπολογισμός 30.000 (Υπουργείο Πολιτισμού)</li>\n</ul>\n<p>Συντάσσονται οι μελέτες και τα τεχνικά δελτία.</p>\n<p>Χρηματοδότηση από πράσινο ταμείο.</p>\n\n<ul>\n<li>Οργάνωση τελωνείου στη Σαμοθράκη για την είσοδο επισκεπτών στη χώρα μας, δια θαλάσσης μέσω σκαφών αναψυχής κλπ</li>\n</ul>\n<p>Υπουργείο Οικονομικών</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 708,
+    "link": "https://kipseli.eu/ergo/nea-erga-parakolouthisi-apo-gianni-laskaraki/",
+    "date": "2025-02-18T14:40:37",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      35,
+      29
+    ],
+    "money": []
+  }
+}

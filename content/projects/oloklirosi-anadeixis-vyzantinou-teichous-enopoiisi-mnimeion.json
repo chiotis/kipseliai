@@ -1,0 +1,43 @@
+{
+  "id": 508,
+  "slug": "oloklirosi-anadeixis-vyzantinou-teichous-enopoiisi-mnimeion",
+  "title": "Ολοκλήρωση ανάδειξης βυζαντινού τείχους ενοποίηση μνημείων",
+  "program": "via-egnatia",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": true,
+    "tender": true,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": null,
+    "final_beneficiary": null,
+    "implementing_body": null,
+    "budget": null,
+    "timeline": null,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 508,
+    "link": "https://kipseli.eu/ergo/oloklirosi-anadeixis-vyzantinou-teichous-enopoiisi-mnimeion/",
+    "date": "2024-11-30T19:26:24",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      3
+    ],
+    "money": []
+  }
+}

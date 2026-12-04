@@ -1,0 +1,54 @@
+{
+  "id": 690,
+  "slug": "syntirisi-apokatastasi-anadeixi-tou-theatrou-kai-ton-allon-mnimeion-tou-ierou-tis-dodonis-fasi-v",
+  "title": "Συντήρηση, αποκατάσταση, ανάδειξη του θεάτρου και των άλλων μνημείων του Ιερού της Δωδώνης – Φάση Β",
+  "program": "politistiki-diadromi-archaion-theatron-ipeirou",
+  "funding_programme_terms": [
+    "ΟΧΕ ΗΠΕΙΡΟΥ"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
+    "final_beneficiary": "ΕΦΑ Ιωαννίνων",
+    "implementing_body": "ΕΦΑ Ιωαννίνων",
+    "budget": "€4,000,000.00",
+    "timeline": "2024-2029",
+    "budget_eur": 4000000.0
+  },
+  "physical_object_html": "<p>Συνέχιση των εργασιών συντήρησης και αποκατάστασης στη μεσαία ζώνη του αρχαίου θεάτρου. Μετά την ολοκλήρωση των εργασιών στην κάτω ζώνη (ΕΣΠΑ 2014-2020), οι εργασίες θα επεκταθούν στη μεσαία ζώνη του κοίλου του θεάτρου.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 690,
+    "link": "https://kipseli.eu/ergo/syntirisi-apokatastasi-anadeixi-tou-theatrou-kai-ton-allon-mnimeion-tou-ierou-tis-dodonis-fasi-v/",
+    "date": "2025-02-18T11:31:03",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      3,
+      27
+    ],
+    "money": [
+      54
+    ]
+  }
+}

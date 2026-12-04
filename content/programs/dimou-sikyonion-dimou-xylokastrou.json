@@ -1,0 +1,89 @@
+{
+  "id": 242,
+  "slug": "dimou-sikyonion-dimou-xylokastrou",
+  "title": "Ο.Χ.Ε. Δήμου Σικυωνίων – Δήμου Ξυλοκάστρου – Ευρωστίνης",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΟΧΕ-Σικυωνας-προσκληση.pdf",
+          "file": "/wp-content/uploads/2024/10/ΟΧΕ-Σικυωνας-προσκληση.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/1.-ΣΤΡΑΤΗΓΙΚΗ_ΟΧΕ-ΞΥΛΟΚΑΣΤΡΟΥ_ΣΙΚΥΩΝΙΩΝ_ΝΕΜΕΑΣ_v14.pdf",
+          "file": "/wp-content/uploads/2024/10/1.-ΣΤΡΑΤΗΓΙΚΗ_ΟΧΕ-ΞΥΛΟΚΑΣΤΡΟΥ_ΣΙΚΥΩΝΙΩΝ_ΝΕΜΕΑΣ_v14.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Απόφαση-Έγκρισης-ΟΧΕ-Δ.-Ξυλόκαστρου-Ευρωστίνης-Σικυωνίων-και-Νεμέας_ΨΩΩ67Λ1-95Τ.pdf",
+          "file": "/wp-content/uploads/2024/10/Απόφαση-Έγκρισης-ΟΧΕ-Δ.-Ξυλόκαστρου-Ευρωστίνης-Σικυωνίων-και-Νεμέας_ΨΩΩ67Λ1-95Τ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "pending",
+      "note": null,
+      "links": []
+    }
+  ],
+  "projects": [
+    "prostasia-apokatastasi-kai-anadeixi-tou-archaiou-theatrou-sikyonos"
+  ],
+  "wp": {
+    "id": 242,
+    "link": "https://kipseli.eu/program/dimou-sikyonion-dimou-xylokastrou/",
+    "date": "2024-10-21T12:21:54",
+    "modified": "2025-04-26T13:01:49",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": 8
+}

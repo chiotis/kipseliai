@@ -1,0 +1,44 @@
+{
+  "id": 1003,
+  "slug": "primodotisi-ton-katoikon-tis-pe-evrou-sto-programma-exoikonomo-me-epipleon-20-epi-tis-epidotisis",
+  "title": "Πριμοδότηση των κατοίκων της ΠΕ Έβρου στο πρόγραμμα “Εξοικονομώ”, με επιπλέον 20% επί της επιδότησης",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Προτείνεται η επέκταση του προγράμματος ‘’Εξοικονομώ’’, με περαιτέρω επιδότηση, με επιπλέον 20% επί της υπάρχουσας, επιδότησης και ευνοικότερα εισοδηματικά κριτήρια για τους κατοίκους της ΠΕ Έβρου.</p>",
+  "purpose_html": "<p>Σκοπιμότητα Προτείνεται η εν λόγω πριμοδότηση, ώστε η κατοικία, να γίνει αποδοτικότερη, απομειώνοντας τα λειτουργικά της έξοδα και αποκτώντας ηπιότερο ενεργειακό και ανθρακικό αποτύπωμα. Ωφελούμενοι Ως δυνητικά ωφελούμενοι, λογίζονται όσοι λάβουν την επιδότηση, αλλά και ολόκληρη η περιοχή, καθώς στόχος είναι η μείωση του ανθρακικού αποτυπώματος των κατοικιών.</p>",
+  "wp": {
+    "id": 1003,
+    "link": "https://kipseli.eu/ergo/primodotisi-ton-katoikon-tis-pe-evrou-sto-programma-exoikonomo-me-epipleon-20-epi-tis-epidotisis/",
+    "date": "2025-04-25T20:27:03",
+    "modified": "2025-06-03T08:05:41",
+    "categories": [
+      55,
+      29
+    ],
+    "money": []
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": 1228,
+  "slug": "anavathmisi-ton-ktiriakon-egkatastaseon-tou-kentrou-istorikis-enimerosis-thermopylon-rso5-2",
+  "title": "Αναβάθμιση των κτιριακών εγκαταστάσεων του Κέντρου Ιστορικής Ενημέρωσης Θερμοπυλών (RSO5.2)",
+  "program": "diadromi-fysis-kai-politismou-stereas-elladas-oidipous",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": true,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://www.stereaellada.gr/sites/default/files/field/file/prosklisi/2025-09/Πρ_76_ΟΧΕ ΠΟΛ_ΨΡΗΨ7ΛΗ-ΝΦΛ.pdf",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Το Κέντρο Ιστορικής Ενημέρωσης Θερμοπυλών βρίσκεται χωροθετημένο στον ευρύτερο χώρο της θέσης της μάχης των Θερμοπυλών και σε όμορο χώρο του μνημείου με το γνωστό άγαλμα του Λεωνίδα. Το κτίριο είναι εμβαδού 875,00 μ2 με ένα τμήμα υπογείου χώρου 69,0 μ2. Στον ένα από τους<br/>\nεκθεσιακούς χώρους προβάλλεται η στερεοσκοπική ταινία της μάχης των Θερμοπυλών και στον άλλο χώρο υπάρχουν οκτώ διαδραστικές οθόνες που περιέχουν τέσσερα θέματα σχετιζόμενα με τη μάχη των Θερμοπυλών. Οι εργασίες των επεμβάσεων στις κτιριακές εγκαταστάσεις αποτελούν τμήμα της ευρύτερης αναβάθμισης και εμπλουτισμού της εκθεσιακής υποδομής (κτήριο και εκθεσιακό περιεχόμενο) του Κέντρου Ιστορικής Ενημέρωσης Θερμοπυλών, αναφορικά με την παροχή πληροφοριών στο κοινό με σύγχρονα τεχνολογικά μέσα και μεθόδους παρουσίασης των σχετιζόμενων<br/>\nεκθεμάτων με τη μάχη των Θερμοπυλών, και ακολουθούν την μουσειολογική – μουσιογραφική αναβάθμιση του Κέντρου<br/>\n(Πράξη 1.1.2.3)</p>",
+  "purpose_html": "",
+  "wp": {
+    "id": 1228,
+    "link": "https://kipseli.eu/ergo/anavathmisi-ton-ktiriakon-egkatastaseon-tou-kentrou-istorikis-enimerosis-thermopylon-rso5-2/",
+    "date": "2025-10-02T15:56:34",
+    "modified": "2025-10-02T15:56:34",
+    "categories": [
+      3
+    ],
+    "money": []
+  }
+}

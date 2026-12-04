@@ -1,0 +1,87 @@
+{
+  "id": 266,
+  "slug": "ioannina",
+  "title": "Β.Α.Α. Ιωαννίνων",
+  "category": "baa",
+  "category_label": "Β.Α.Α.",
+  "intro_html": "",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Απόφαση-Δημοτικού-Συμβουλίου-365_2024.pdf",
+          "file": "/wp-content/uploads/2024/10/Απόφαση-Δημοτικού-Συμβουλίου-365_2024.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΒΑΑ-ΗΠΕΙΡΟΥ.pdf",
+          "file": "/wp-content/uploads/2024/10/ΒΑΑ-ΗΠΕΙΡΟΥ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΨΜ6Ε7Λ9-Ο4Θ.pdf",
+          "file": "/wp-content/uploads/2024/10/ΨΜ6Ε7Λ9-Ο4Θ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "done",
+      "note": "Δείτε παρακάτω τα Έργα και τις Δράσεις",
+      "links": []
+    }
+  ],
+  "projects": [],
+  "wp": {
+    "id": 266,
+    "link": "https://kipseli.eu/program/ioannina/",
+    "date": "2024-10-21T12:51:45",
+    "modified": "2026-02-10T14:34:10",
+    "categories": [
+      5
+    ]
+  },
+  "home_order": 13
+}

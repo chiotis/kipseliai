@@ -1,0 +1,44 @@
+{
+  "id": 1004,
+  "slug": "epanenarxi-kai-anavathmisi-ton-programmaton-anakyklono-allazo-syskevi-kai-anakyklono-allazo-thermosifona",
+  "title": "Επανέναρξη και αναβάθμιση των προγραμμάτων Ανακυκλώνω – Αλλάζω συσκευή και Ανακυκλώνω – Αλλάζω Θερμοσίφωνα",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Προτείνεται η επανέναρξη των προγραμμάτων ‘’Ανακυκλώνω – Αλλάζω συσκευή’’ και ‘’Ανακυκλώνω – Αλλάζω Θερμοσίφωνα’’, που να αφορά τους πολίτες της ΠΕ Έβρου, με περαιτέρω της πρότερης επιδότηση, καθώς μέσω αυτών των προγραμμάτων, οι ανάγκες σε ενέργεια για τη χρήση των ανάλογων συσκευών, μπορεί να απομειωθούν σε ποσοστά μέχρι και άνω του 60%, κάνοντας την κατοικία ενεργειακά σημαντικά αποδοτικότερη. Επιπλέον, προτείνεται η επιπλέον επιδότηση των επιχειρήσεων της περιοχής, που δικαιούνται να εγγραφούν στο πρόγραμμα Ανακυκλώνω – Αλλάζω συσκευή 2</p>",
+  "purpose_html": "<p>Σκοπιμότητα Προτείνεται η εν λόγω επιπλέον εποδότηση, ώστε να μειωθεί σημαντικά το ενεργειακό αποτύπωμα των κτιρίων, καθώς μέσω του συνδυασμού των αναβαθμίσεων αυτών, μπορεί να επιτευχθεί μέχρι και 60% εξοικονόμηση ενέργειας. Ωφελούμενοι Ως δυνητικά ωφελούμενοι, λογίζονται όσοι λάβουν την επιδότηση, αλλά και ολόκληρη η περιοχή, καθώς στόχος είναι η μείωση του ανθρακικού αποτυπώματος των κτιρίων.</p>",
+  "wp": {
+    "id": 1004,
+    "link": "https://kipseli.eu/ergo/epanenarxi-kai-anavathmisi-ton-programmaton-anakyklono-allazo-syskevi-kai-anakyklono-allazo-thermosifona/",
+    "date": "2025-04-25T20:28:01",
+    "modified": "2025-06-03T08:05:41",
+    "categories": [
+      55,
+      29
+    ],
+    "money": []
+  }
+}

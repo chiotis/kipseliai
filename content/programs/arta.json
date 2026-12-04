@@ -1,0 +1,89 @@
+{
+  "id": 267,
+  "slug": "arta",
+  "title": "Β.Α.Α. ‘Αρτας",
+  "category": "baa",
+  "category_label": "Β.Α.Α.",
+  "intro_html": "<p>Την περίοδο αυτή το Σωματείο «ΔΙΑΖΩΜΑ» αναπτύσσει σε συνεργασία με τον Δήμο Αρταίων και τους αρμόδιους φορείς και ένα ολιστικό πρόγραμμα Βιώσιμης Αστικής Ανάπτυξης – δημιουργία Πολιτιστικής Διαδρομής για την πόλη της Άρτας, το οποίο φιλοδοξούμε ότι θα αναδείξει σε μια ενιαία διαδρομή το πλούσιο πολιτιστικό απόθεμα της πόλης, ενώ ταυτόχρονα θα προωθήσει δράσεις για τη βελτίωση του παρακάτω τριπτύχου: της λειτουργικότητας, της προσβασιμότητας και της αισθητικής της πόλης. Παράλληλα θα προτείνει δράσεις που θα εξασφαλίσουν την ανεμπόδιστη ροή για τέσσερις σημαντικές κατηγορίες μετακίνησης: των ΑΜΕΑ, των πεζών, των ποδηλάτων και των αυτοκινήτων</p>",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/1.-ΣΒΑΑ-Δ-ΑΡΤΑΙΩΝ-1.pdf",
+          "file": "/wp-content/uploads/2024/10/1.-ΣΒΑΑ-Δ-ΑΡΤΑΙΩΝ-1.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΡΗΝΣ7Λ9-ΟΛΑ.pdf-ΒΑΑ-Αρτας-Προσκληση.pdf",
+          "file": "/wp-content/uploads/2024/10/ΡΗΝΣ7Λ9-ΟΛΑ.pdf-ΒΑΑ-Αρτας-Προσκληση.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Ψ11Φ7Λ9-ΩΗΧ.pdf",
+          "file": "/wp-content/uploads/2024/10/Ψ11Φ7Λ9-ΩΗΧ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "pending",
+      "note": null,
+      "links": []
+    }
+  ],
+  "projects": [
+    "politistiki-diadromi-syndesis-archaiologikon-choron-mnimeion-stin-poli-tis-artas"
+  ],
+  "wp": {
+    "id": 267,
+    "link": "https://kipseli.eu/program/arta/",
+    "date": "2024-10-21T12:52:03",
+    "modified": "2025-04-29T14:12:18",
+    "categories": [
+      5
+    ]
+  },
+  "home_order": 12
+}

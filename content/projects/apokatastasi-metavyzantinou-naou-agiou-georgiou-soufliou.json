@@ -1,0 +1,53 @@
+{
+  "id": 654,
+  "slug": "apokatastasi-metavyzantinou-naou-agiou-georgiou-soufliou",
+  "title": "Αποκατάσταση μεταβυζαντινού ναού Αγίου Γεωργίου Σουφλίου",
+  "program": "via-egnatia",
+  "funding_programme_terms": [
+    "«Ανατολική Μακεδονία - Θράκη» 2021-2027"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": true,
+    "tender": true,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": null,
+    "final_beneficiary": null,
+    "implementing_body": null,
+    "budget": null,
+    "timeline": null,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πράξη Ένταξης",
+      "url": "https://diavgeia.gov.gr/doc/ΨΣΛΙ7ΛΒ-6ΕΑ?inline=true",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "«Ανατολική Μακεδονία - Θράκη» 2021-2027",
+    "final_beneficiary": "ΔΗΜΟΣ ΣΟΥΦΛΙΟΥ",
+    "implementing_body": "ΔΗΜΟΣ ΣΟΥΦΛΙΟΥ",
+    "budget": "€752,358.88",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": 752358.88
+  },
+  "physical_object_html": "<p>Με το προτεινόμενο έργο αποκαθίσταται στην αρχική μορφή, στο βαθμό που αυτό θα καταστεί δυνατόν, εσωτερικά και<br/>\nεξωτερικά ο ναός, το κωδωνοστάσιο και ο περιβάλλων αυτόν χώρος, με τις απαραίτητες αποκαταστάσεις, αντικαταστάσεις<br/>\nκαι συμπληρώσεις, χωρίς να τροποποιηθεί η μορφή, η αρχιτεκτονική και κατασκευαστικά χαρακτηριστικά. Επίσης θα<br/>\nεκσυγχρονιστεί το σύστημα θέρμανσης/ψύξης με αντλία θερμότητας αέρος- νερού και μονάδες ανεμιστήρα, θα εγκατασταθεί<br/>\nσύστημα πυρανίχνευσης- πυροπροστασίας και θα απομακρυνθούν οι στύλοι και τα καλώδια ηλεκτροφωτισμού για την<br/>\nαισθητική βελτιστοποίηση του αντικειμένου. Για την σήμανση θα τοποθετηθούν μεταλλικές πλευρικές πινακίδες<br/>\nκατεύθυνσης και ξύλινη πινακίδα ενημέρωσης με προστατευτικό ξύλινο στέγαστρο.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 654,
+    "link": "https://kipseli.eu/ergo/apokatastasi-metavyzantinou-naou-agiou-georgiou-soufliou/",
+    "date": "2025-02-06T14:00:57",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [
+      3
+    ],
+    "money": [
+      47
+    ]
+  }
+}

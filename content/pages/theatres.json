@@ -1,0 +1,2324 @@
+{
+  "nodes": [
+    {
+      "depth": 0,
+      "id": "97d309a",
+      "parent": "",
+      "kind": "container"
+    },
+    {
+      "depth": 1,
+      "id": "36d15cd",
+      "parent": "97d309a",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαία Θέατρα - «Με μια Ματιά»"
+    },
+    {
+      "depth": 1,
+      "id": "10b833c",
+      "parent": "97d309a",
+      "kind": "loop-grid.post"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1347",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-avdiron/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1347",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Αβδήρων"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "a7127ab",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "54c96cb",
+      "parent": "a7127ab",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "63c227e",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "443105b",
+      "parent": "63c227e",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1288",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-aigeiras/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1288",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Αιγείρας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "73a4670",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2beb9a9",
+      "parent": "73a4670",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "63c227e",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "443105b",
+      "parent": "63c227e",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "588e3ac",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "c9cb0e0",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1370",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-amvrakias-mikro/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1370",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Αμβρακίας (μικρό)"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1502",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-amfipolis/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1502",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο Θέατρο Αμφίπολης"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1371",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-apteras/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1371",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Απτέρας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1372",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-acharnon/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1372",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Αχαρνών"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1373",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-gitanon/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1373",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Γιτάνων"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1374",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-delfon/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1374",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Δελφών"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1375",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-dilou/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1375",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Δήλου"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1376",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-dimitriados/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1376",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Δημητριάδος"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1377",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-dionysou/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1377",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Διονύσου"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1378",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-dodonis/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1378",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Δωδώνης"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1379",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-eretrias/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1379",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Ερέτριας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1380",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-zeas/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1380",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Ζέας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1381",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-thasou/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1381",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Θάσου"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1382",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-thiras/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1382",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Θήρας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1383",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-ierapetras/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1383",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Ιεράπετρας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1384",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-ikarias-attikis-dionysou/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1384",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Ικαρίας Αττικής (Διονύσου)"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1385",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-kavireiou-thivas/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1385",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Καβιρείου Θήβας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1386",
+      "parent": "10b833c",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/theatre/archaio-theatro-kalydonas/"
+    },
+    {
+      "depth": 3,
+      "id": "475f25b",
+      "parent": "e-loop-item-1386",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "f17438b",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "5aaa2ed",
+      "parent": "f17438b",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Αρχαίο θέατρο Καλυδώνας"
+    },
+    {
+      "depth": 4,
+      "id": "c333662",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "f718d90",
+      "parent": "c333662",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2fc24ea",
+      "parent": "f718d90",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Γεωφυσικές Έρευνες"
+    },
+    {
+      "depth": 4,
+      "id": "bf6eec9",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "3c0bc3a",
+      "parent": "bf6eec9",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "d94e17e",
+      "parent": "3c0bc3a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Απαλλοτριώσεις"
+    },
+    {
+      "depth": 4,
+      "id": "02a81c5",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "8661d8a",
+      "parent": "02a81c5",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a5d3913",
+      "parent": "8661d8a",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Ανασκαφές"
+    },
+    {
+      "depth": 4,
+      "id": "b8c4fc2",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "fd5b06f",
+      "parent": "b8c4fc2",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Μελέτες Αποκατάστασης"
+    },
+    {
+      "depth": 4,
+      "id": "d8b24fe",
+      "parent": "475f25b",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4e29f74",
+      "parent": "d8b24fe",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εργασίες Αποκατάστασης"
+    }
+  ]
+}

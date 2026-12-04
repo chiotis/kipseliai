@@ -1,0 +1,44 @@
+{
+  "id": 706,
+  "slug": "zeolithos",
+  "title": "Ζεόλιθος",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Προκήρυξη διεθνούς διαγωνισμού για την εγκατάσταση επενδυτή δημιουργίας καθετοποιημένης μονάδας παραγωγής υποπροϊόντων εκ του κοιτάσματος 100 εκατ. τόνων Ζεολίθου στα Πετρωτά του Βορείου Έβρου.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 706,
+    "link": "https://kipseli.eu/ergo/zeolithos/",
+    "date": "2025-02-18T14:36:07",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      35,
+      29
+    ],
+    "money": []
+  }
+}

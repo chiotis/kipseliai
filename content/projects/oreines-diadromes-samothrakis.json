@@ -1,0 +1,44 @@
+{
+  "id": 703,
+  "slug": "oreines-diadromes-samothrakis",
+  "title": "Ορεινές διαδρομές Σαμοθράκης",
+  "program": "evros-meta",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Κατασκευή ασφαλών 8-10 πεζοπορικών ορεινών διαδρομών στη Σαμοθράκη</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 703,
+    "link": "https://kipseli.eu/ergo/oreines-diadromes-samothrakis/",
+    "date": "2025-02-18T14:34:33",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      35,
+      29
+    ],
+    "money": []
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": 246,
+  "slug": "emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis",
+  "title": "O.X.E. Εμβληματικών Διαδρομών / Περιβάλλον και Πολιτισμός της Περιφέρειας Κρήτης",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Ενημερωτικό_Έντυπο_.pdf",
+          "file": "/wp-content/uploads/2024/10/Ενημερωτικό_Έντυπο_.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΠΡΟΣΚΛΗΣΗ_ΟΧΕ_2.pdf",
+          "file": "/wp-content/uploads/2024/10/ΠΡΟΣΚΛΗΣΗ_ΟΧΕ_2.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://www.crete.gov.gr/diavoulevsi-stratigikis-oche-emvlimatikon-diadromon-perifereias-kritis/",
+          "file": null
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΕΥΔ_04.11.2024.τελικό_ΟΧΕ-ΕΜΒΛΗΜΑΤΙΚΩΝ-ΔΙΑΔΡΟΜΩΝ.pdf",
+          "file": "/wp-content/uploads/2024/10/ΕΥΔ_04.11.2024.τελικό_ΟΧΕ-ΕΜΒΛΗΜΑΤΙΚΩΝ-ΔΙΑΔΡΟΜΩΝ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/0_Απόφαση-Έγκρισης-ΟΧΕ-ΕΜΒΛΗΜΑΤΙΚΩΝ-ΔΙΑΔΡΟΜΩΝ_αδα.pdf",
+          "file": "/wp-content/uploads/2024/10/0_Απόφαση-Έγκρισης-ΟΧΕ-ΕΜΒΛΗΜΑΤΙΚΩΝ-ΔΙΑΔΡΟΜΩΝ_αδα.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "pending",
+      "note": null,
+      "links": []
+    }
+  ],
+  "projects": [],
+  "wp": {
+    "id": 246,
+    "link": "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+    "date": "2024-10-21T12:42:58",
+    "modified": "2026-02-03T14:10:07",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": 6
+}

@@ -1,0 +1,89 @@
+{
+  "id": 264,
+  "slug": "igoumenitsa",
+  "title": "Β.Α.Α. Ηγουμενίτσας",
+  "category": "baa",
+  "category_label": "Β.Α.Α.",
+  "intro_html": "",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/1η-ΕΠΙΚΑΙΡΟΠΟΙΗΣΗ-ΣΒΑΑ_ΗΓΟΥΜΕΝΙΤΣΑΣ_ΙΟΥΛΙΟΣ_2024.pdf",
+          "file": "/wp-content/uploads/2024/10/1η-ΕΠΙΚΑΙΡΟΠΟΙΗΣΗ-ΣΒΑΑ_ΗΓΟΥΜΕΝΙΤΣΑΣ_ΙΟΥΛΙΟΣ_2024.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/6ΩΗΟΩΡΙ-ΡΚ1.pdf",
+          "file": "/wp-content/uploads/2024/10/6ΩΗΟΩΡΙ-ΡΚ1.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/9ΚΗ97Λ9-ΥΗ6.pdf",
+          "file": "/wp-content/uploads/2024/10/9ΚΗ97Λ9-ΥΗ6.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "done",
+      "note": "Δείτε παρακάτω τα Έργα και τις Δράσεις",
+      "links": []
+    }
+  ],
+  "projects": [
+    "paremvaseis-perivallontikis-anavathmisis-paraktion-kai-parochthion-periochon-dimou-igoumenitsas"
+  ],
+  "wp": {
+    "id": 264,
+    "link": "https://kipseli.eu/program/igoumenitsa/",
+    "date": "2024-10-21T12:51:12",
+    "modified": "2025-04-26T13:02:54",
+    "categories": [
+      5
+    ]
+  },
+  "home_order": 15
+}

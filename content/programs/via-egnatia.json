@@ -1,0 +1,109 @@
+{
+  "id": 249,
+  "slug": "via-egnatia",
+  "title": "Πολιτιστική διαδρομή της Εγνατίας Οδού (Via Egnatia)",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "<p><em>Ο περιηγητής του 21ου αιώνα αναζητά ολιστικές εμπειρίες. Ακολουθεί τα υλικά και άυλα ίχνη της Εγνατίας Οδού, σε πόλεις αρχαίες και νέες, σε στεριές και θάλασσες, και αναπνέει τον αέρα 2.500 χρόνων ιστορίας και πολιτισμού μέσα από μια σύγχρονη ολοκληρωμένη πολιτιστική διαδρομή.</em></p>\n<p>Η <em>«Πολιτιστική διαδρομή της Εγνατίας Οδού», </em>είναι ένα αναπτυξιακό πρόγραμμα για την Περιφέρεια Ανατολικής Μακεδονίας και Θράκης και συγκεκριμένα, ένα επώνυμο και ολιστικό προϊόν πολιτιστικού τουρισμού, το οποίο διαμορφώνεται στη βάση ενός συγκεκριμένου συνεκτικού στοιχείου, που είναι η ενοποίηση των αρχαιολογικών χώρων και μνημείων που περιβάλλουν την Εγνατία Οδό. Τα ίχνη της Εγνατίας οδού και η ιστορική της διαδρομή μέσα στα 2.500 χρόνια της ύπαρξής της αποτελούν τον καμβά για τη δημιουργία μιας σύγχρονης περιηγητικής διαδρομής που θα συνδέει τους αρχαιολογικούς και ιστορικούς χώρους της Περιφέρειας. Στρατηγικός στόχος αυτής της Ολοκληρωμένης Χωρικής Επένδυσης είναι να δημιουργηθεί ένα ολοκληρωμένο πλέγμα τουριστικών προορισμών με παρεμβάσεις σε σημαντικούς πόρους πολιτιστικής κληρονομιάς, σε αστικά κέντρα και σε πόλους τουριστικής ανάπτυξης.</p>",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/OXE_Egnatia_final.pdf",
+          "file": "/wp-content/uploads/2024/10/OXE_Egnatia_final.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://www.eydamth.gr/images/site_2021_27/ArticleID_0620/ΠΑΡΑΡΤΗΜΑ_6.4_ΔΙΑΒΟΥΛΕΥΣΗ.pdf",
+          "file": null
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/2ο_Παραδοτέο-1.pdf",
+          "file": "/wp-content/uploads/2024/10/2ο_Παραδοτέο-1.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Απόφαση_Έγκρισης_Επικαιροποιημένης_ΟΧΕ-ΕΓΝΑΤΙΑΣ__2021-2027_698Ο7ΛΒ-14Π.pdf",
+          "file": "/wp-content/uploads/2024/10/Απόφαση_Έγκρισης_Επικαιροποιημένης_ΟΧΕ-ΕΓΝΑΤΙΑΣ__2021-2027_698Ο7ΛΒ-14Π.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "done",
+      "note": "Δείτε παρακάτω τα Έργα και τις Δράσεις",
+      "links": []
+    }
+  ],
+  "projects": [
+    "nychterinos-fotismos-kastrou-choras-samothrakis",
+    "apokatastasi-metavyzantinou-naou-agiou-georgiou-soufliou",
+    "veltiosi-diamorfosi-odou-maroneias-paralias-petroton-orion-n-evrou",
+    "schedio-enopoiisis-archaiologikon-choron-organosi-astikon-kai-touristikon-ypodomon-didymoteichou",
+    "prostasia-kai-anavathmisi-ypodomon-archaiou-theatrou-maroneias",
+    "eksygchronismos-ton-ypodomon-tou-thermalistikou-kentrou-krinidon-kavalas",
+    "paidikos-choros-politismou-dimou-xanthis",
+    "organosi-kai-proetoimasia-epanekthesis-archaiologikou-mouseiou-komotinis-dimiourgia-periodikis-ekthesis-romaiki-komotini",
+    "apokatastasi-kai-anadeixi-palias-mitropolis-pnevmatiko-kentro-ieras-mitropolis-maroneias-kai-komotinis-syntirisi-diarrythmisi-energeiaki-anavathmisi-anamorfosi",
+    "anadeixi-sybliromatikon-archaiologikon-choron-avdiron",
+    "apokatastasi-kai-anadeixi-archaiou-theatrou-thasou-v-fasi",
+    "apokatastasi-kai-anadeixi-tou-ierou-naou-agias-sofias-dramas-b-fasi",
+    "epichorigisi-tis-etad-gia-tin-ylopoiisi-tis-praxis-oikotouristiko-parko-fanariou-rodopis-eksygchronismos-vasikonn-diktyon-ypodomis-kai-anaptyxis-neon-touristikon-ypodomon",
+    "prostasia-kai-anadeixi-tou-tafikou-tymvou-tis-mikris-doxiparas-zonis",
+    "oloklirosi-anadeixis-vyzantinou-teichous-enopoiisi-mnimeion"
+  ],
+  "wp": {
+    "id": 249,
+    "link": "https://kipseli.eu/program/via-egnatia/",
+    "date": "2024-10-21T12:44:16",
+    "modified": "2026-02-10T14:19:18",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": 4
+}

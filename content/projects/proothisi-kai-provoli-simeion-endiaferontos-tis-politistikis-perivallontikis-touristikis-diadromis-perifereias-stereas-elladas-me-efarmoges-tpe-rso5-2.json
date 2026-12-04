@@ -1,0 +1,49 @@
+{
+  "id": 1237,
+  "slug": "proothisi-kai-provoli-simeion-endiaferontos-tis-politistikis-perivallontikis-touristikis-diadromis-perifereias-stereas-elladas-me-efarmoges-tpe-rso5-2",
+  "title": "Προώθηση και Προβολή Σημείων Ενδιαφέροντος της Πολιτιστικής, Περιβαλλοντικής, Τουριστικής Διαδρομής Περιφέρειας Στερεάς Ελλάδας, με εφαρμογές ΤΠΕ (RSO5.2)",
+  "program": "diadromi-fysis-kai-politismou-stereas-elladas-oidipous",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": true,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://www.stereaellada.gr/sites/default/files/field/file/prosklisi/2025-09/Πρ_76_ΟΧΕ ΠΟΛ_ΨΡΗΨ7ΛΗ-ΝΦΛ.pdf",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "<p>Η δράση αφορά στη δημιουργία ψηφιακής δημόσιας υποδομής (εξοπλισμός και λογισμικό ΤΠΕ τοπικού χαρακτήρα) για την προώθηση, οργάνωση και υποστήριξη μιας βιωματικής εξερεύνησης στο πλαίσιο της Στρατηγικής Ολοκληρωμένης Χωρικής Επένδυσης (ΟΧΕ), με τίτλο «Πολιτιστική, Περιβαλλοντική, Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας». Πρόκειται για δράση που αφορά την ανάδειξη των πόλων της Διαδρομής στοχεύοντας στην παροχή περισσότερων και βελτιωμένων ποιοτικών υπηρεσιών, έτσι ώστε να καταστούν πιο ελκυστικοί για τους επισκέπτες.</p>",
+  "purpose_html": "",
+  "wp": {
+    "id": 1237,
+    "link": "https://kipseli.eu/ergo/proothisi-kai-provoli-simeion-endiaferontos-tis-politistikis-perivallontikis-touristikis-diadromis-perifereias-stereas-elladas-me-efarmoges-tpe-rso5-2/",
+    "date": "2025-10-02T16:11:45",
+    "modified": "2025-10-02T16:12:46",
+    "categories": [
+      3
+    ],
+    "money": []
+  }
+}

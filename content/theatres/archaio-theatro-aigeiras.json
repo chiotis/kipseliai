@@ -1,0 +1,21 @@
+{
+  "id": 1288,
+  "slug": "archaio-theatro-aigeiras",
+  "title": "Αρχαίο θέατρο Αιγείρας",
+  "at_a_glance": {
+    "geophysical_surveys": false,
+    "expropriations": true,
+    "excavations": true,
+    "restoration_studies": true,
+    "restoration_works": true
+  },
+  "status_html": "Έχει ολοκληρωθεί η Α΄ φάση της αποκατάστασής του.",
+  "next_step_html": "Ανάθεση μελέτης για τη Β΄ φάση αποκατάστασης του θεάτρου και ένταξή της σε χρηματοδοτικό πρόγραμμα.",
+  "more_info_url": "https://diazoma.gr/theaters/αρχαίο-θέατρο-αιγείρας/",
+  "wp": {
+    "id": 1288,
+    "link": "https://kipseli.eu/theatre/archaio-theatro-aigeiras/",
+    "date": "2026-01-20T08:27:01",
+    "modified": "2026-01-21T08:29:19"
+  }
+}

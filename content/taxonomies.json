@@ -1,0 +1,277 @@
+{
+  "categories": [
+    {
+      "id": 3,
+      "count": 47,
+      "name": "O.Χ.Ε.",
+      "slug": "oxe",
+      "parent": 0
+    },
+    {
+      "id": 5,
+      "count": 11,
+      "name": "Β.Α.Α.",
+      "slug": "baa",
+      "parent": 0
+    },
+    {
+      "id": 37,
+      "count": 9,
+      "name": "Εβρος- NET",
+      "slug": "evros-net",
+      "parent": 30
+    },
+    {
+      "id": 55,
+      "count": 12,
+      "name": "Ενέργεια",
+      "slug": "energeia",
+      "parent": 0
+    },
+    {
+      "id": 30,
+      "count": 0,
+      "name": "Κα;τηγορία έργου",
+      "slug": "katigoria-ergou",
+      "parent": 0
+    },
+    {
+      "id": 26,
+      "count": 0,
+      "name": "Κατάσταση Δελτίου",
+      "slug": "katastasi-deltiou",
+      "parent": 0
+    },
+    {
+      "id": 1,
+      "count": 0,
+      "name": "Νέα",
+      "slug": "news",
+      "parent": 0
+    },
+    {
+      "id": 35,
+      "count": 5,
+      "name": "Νέα Έργα",
+      "slug": "nea-erga",
+      "parent": 30
+    },
+    {
+      "id": 27,
+      "count": 23,
+      "name": "Ολοκληρωμένο Δελτίο",
+      "slug": "olokliromeno",
+      "parent": 26
+    },
+    {
+      "id": 39,
+      "count": 2,
+      "name": "Ολοκληρωμένο Έργο",
+      "slug": "olokliromeno-ergo",
+      "parent": 26
+    },
+    {
+      "id": 32,
+      "count": 1,
+      "name": "Παιδεία",
+      "slug": "paideia",
+      "parent": 30
+    },
+    {
+      "id": 29,
+      "count": 40,
+      "name": "Περιγραφή",
+      "slug": "perigrafi",
+      "parent": 26
+    },
+    {
+      "id": 31,
+      "count": 5,
+      "name": "Πολιτισμός",
+      "slug": "politismos",
+      "parent": 30
+    },
+    {
+      "id": 28,
+      "count": 2,
+      "name": "Πρόπλασμα Τεχνικού Δελτίου",
+      "slug": "proplasma-technikou-deltiou",
+      "parent": 26
+    },
+    {
+      "id": 80,
+      "count": 2,
+      "name": "Πρωτογενής Παραγωγή",
+      "slug": "protogenis-paragogi",
+      "parent": 0
+    },
+    {
+      "id": 34,
+      "count": 1,
+      "name": "Πρωτογενής Τομέας",
+      "slug": "protogenis-tomeas",
+      "parent": 30
+    },
+    {
+      "id": 33,
+      "count": 10,
+      "name": "Υγεία",
+      "slug": "ygeia",
+      "parent": 30
+    }
+  ],
+  "money": [
+    {
+      "id": 47,
+      "count": 11,
+      "description": "",
+      "name": "«Ανατολική Μακεδονία - Θράκη» 2021-2027",
+      "slug": "anatoliki-makedonia-thraki-2021-2027",
+      "parent": 0
+    },
+    {
+      "id": 59,
+      "count": 1,
+      "description": "",
+      "name": "ΒΑΑ ΑΡΤΑΣ",
+      "slug": "vaa-artas",
+      "parent": 0
+    },
+    {
+      "id": 76,
+      "count": 1,
+      "description": "",
+      "name": "ΒΑΑ Ηγουμενίτσας",
+      "slug": "vaa-igoumenitsas",
+      "parent": 0
+    },
+    {
+      "id": 77,
+      "count": 0,
+      "description": "",
+      "name": "ΒΑΑ Ιωαννίνων",
+      "slug": "vaa-ioanninon",
+      "parent": 0
+    },
+    {
+      "id": 78,
+      "count": 1,
+      "description": "",
+      "name": "ΒΑΑ Κέρκυρας",
+      "slug": "vaa-kerkyras",
+      "parent": 0
+    },
+    {
+      "id": 57,
+      "count": 0,
+      "description": "",
+      "name": "ΒΑΑ ΠΡΕΒΕΖΑΣ",
+      "slug": "vaa-prevezas",
+      "parent": 0
+    },
+    {
+      "id": 43,
+      "count": 2,
+      "description": "",
+      "name": "ΔΩΡΕΑΝ",
+      "slug": "dorean",
+      "parent": 0
+    },
+    {
+      "id": 46,
+      "count": 1,
+      "description": "",
+      "name": "Ελλάδα 2.0 - Εθνικό Σχέδιο Ανάκαμψης και Ανθεκτικότητας",
+      "slug": "ellada-2-0-ethniko-schedio-anakampsis-kai-anthektikotitas",
+      "parent": 0
+    },
+    {
+      "id": 66,
+      "count": 1,
+      "description": "",
+      "name": "ΟΧΕ - ΒΑΑ των Δήμων Λεβαδέων Θηβαίων και Αλιάρτου Θεσπιέων",
+      "slug": "vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon",
+      "parent": 0
+    },
+    {
+      "id": 64,
+      "count": 1,
+      "description": "",
+      "name": "ΟΧΕ Δήμου Σικυωνίων - Δήμου Ξυλοκάστρου – Ευρωστίνης",
+      "slug": "oche-dimou-sikyonion-dimou-xylokastrou-evrostinis",
+      "parent": 0
+    },
+    {
+      "id": 54,
+      "count": 7,
+      "description": "",
+      "name": "ΟΧΕ ΗΠΕΙΡΟΥ",
+      "slug": "oche-ipeirou",
+      "parent": 0
+    },
+    {
+      "id": 81,
+      "count": 0,
+      "description": "",
+      "name": "ΟΧΕ ΘΕΣΣΑΛΙΑΣ",
+      "slug": "oche-thessalias",
+      "parent": 0
+    },
+    {
+      "id": 52,
+      "count": 3,
+      "description": "",
+      "name": "ΟΧΕ Πολιτισμού Αττικής",
+      "slug": "oche-politismou-attikis",
+      "parent": 0
+    },
+    {
+      "id": 51,
+      "count": 1,
+      "description": "",
+      "name": "ΠεΠ «ΣΤΕΡΕΑ ΕΛΛΑΔΑ 2021-2027»",
+      "slug": "pep-sterea-ellada-2021-2027",
+      "parent": 0
+    },
+    {
+      "id": 49,
+      "count": 1,
+      "description": "",
+      "name": "Πολιτιστική - Περιβαλλοντική - Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας (OXE ΟΙΔΙΠΟΥΣ)",
+      "slug": "politistiki-perivallontiki-touristiki-diadromi-perifereias-stereas-elladas",
+      "parent": 0
+    },
+    {
+      "id": 44,
+      "count": 1,
+      "description": "",
+      "name": "Πράσινο Ταμείο",
+      "slug": "prasino-tameio",
+      "parent": 0
+    },
+    {
+      "id": 42,
+      "count": 1,
+      "description": "",
+      "name": "ΠΡΟΓΡΑΜΜΑ “ΨΗΦΙΑΚΟΣ ΜΕΤΑΣΧΗΜΑΤΙΣΜΟΣ”",
+      "slug": "programma-psifiakos-metaschimatismos",
+      "parent": 0
+    },
+    {
+      "id": 38,
+      "count": 2,
+      "description": "",
+      "name": "ΧΟΡΗΓΙΑ",
+      "slug": "chorigia",
+      "parent": 0
+    },
+    {
+      "id": 41,
+      "count": 1,
+      "description": "",
+      "name": "Χρηστή Διακυβέρνηση",
+      "slug": "eea-grants",
+      "parent": 0
+    }
+  ]
+}

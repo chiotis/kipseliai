@@ -1,0 +1,127 @@
+{
+  "id": 250,
+  "slug": "evros-meta",
+  "title": "ΕΒΡΟΣ ΜΕΤΑ",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/εβρος-μετα-στρατηγικη.pdf",
+          "file": "/wp-content/uploads/2024/10/εβρος-μετα-στρατηγικη.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Πρόσκληση_ΟΧΕ_ΕΒΡΟΣ-ΜΕΤΑ_Ψ0ΦΦ7ΛΒ-ΚΞΙ.pdf",
+          "file": "/wp-content/uploads/2024/10/Πρόσκληση_ΟΧΕ_ΕΒΡΟΣ-ΜΕΤΑ_Ψ0ΦΦ7ΛΒ-ΚΞΙ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τν Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "pending",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "pending",
+      "note": null,
+      "links": []
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "pending",
+      "note": null,
+      "links": []
+    }
+  ],
+  "projects": [
+    "ekthesi-agrotikon-proionton-evrou-metro-syntagmatos",
+    "anoichto-rafi",
+    "alysides-efodiasmou",
+    "metaschimatismos-samothrakis-se-prasino-nisi-entaxi-samothrakis-stin-protovoulia-greco-islands",
+    "erevnitiko-programma-sto-dpth-gia-paragogi-ydrogonou-apo-ape",
+    "meleti-efiktotitas-antlisiotamiefsis-stin-pe-evrou",
+    "meleti-idrysis-energeiakis-koinotitas",
+    "epanenarxi-kai-anavathmisi-ton-programmaton-anakyklono-allazo-syskevi-kai-anakyklono-allazo-thermosifona",
+    "primodotisi-ton-katoikon-tis-pe-evrou-sto-programma-exoikonomo-me-epipleon-20-epi-tis-epidotisis",
+    "primodotisi-ton-katoikon-tis-pe-evrou-sto-programma-kinoumai-ilektrika",
+    "antikatastasi-ton-ochimaton-ton-dimon-didymoteichou-soufliou-kai-samothrakis-me-ilektrika",
+    "ekpaidefsi-ton-politon-tis-pe-evrou-sti-simasia-kai-ti-chrisi-tis-kobostopoiisis",
+    "anakataskevi-dimarcheiou-samothrakis-me-vioklimatiko-schediasmo",
+    "energeiaki-anavathmisi-enos-scholeiou-tou-dimou-didymoteichou",
+    "energeiaki-anavathmisi-ton-ekpaideftirion-lavaron-d-e-orfea-dimou-soufliou",
+    "iatrotechnologikos-exoplismos-gia-gn-didymoteichou",
+    "ylika-kai-ergasies-gia-tin-pliri-leitourgikotita-tou-elikodromiou-tou-pgn-alexandroupolis",
+    "kiniti-monada-psychikis-ygeias",
+    "iatrotechnologikos-exoplismos-se-kentra-ygeias-evrou",
+    "dimiourgia-chartas-koinonikis-merimnas-gia-ta-diktya-ygeias-kai-pronoias-sto-plaisio-tis-anasygkrotisis-tou-evrou",
+    "proliptiki-iatriki-draseis-provolis-kai-enimerosis-se-diafora-simeia-tou-evrou",
+    "ypiresia-metaforas-iatrofarmakeftikou-ylikou-me-ti-chrisi-mi-epandromenon-aerochimaton",
+    "ploto-asthenoforo-gia-ta-dromologia-samothrakis-alexandroupolis",
+    "ergasies-anavathmisis-tou-p-g-n-alexandroupolis",
+    "thematikes-diadromes-se-mouseia-tou-evrou-me-ti-chrisi-kinitou-kai-ochi-exeidikevmenou-epitopiou-exoplismou-tha-dinetai-i-dynatotita-me-ti-voitheia-ai-dimiourgias-thematikon-diadromon-kat-epilog",
+    "platforma-parakolouthisis-kai-axiologisis-psifiakou-metaschimatismou",
+    "digigov-innohub-ikanopoiisi-anagkon-dimosiou-tomea-kai-topikis-aftodioikisis-mesa-apo-tin-ylopoiisi-pilotikon-efarmogon-axiopoiontas-proigmenes-psifiakes-technologies-me-anoichto-logismiko-anoicht",
+    "schediasi-kai-anaptyxi-kainotomon-psifiakon-technologikon-ypodomon-kai-ypiresion-gia-to-programma-anasygkrotisis-kai-anaptyxis-tou-evrou",
+    "psifiaki-chartografisi-amea-diadiktyaki-platforma-pou-skopo-echei-na-engrapsei-atoma-amea-syllogous-amea-kai-ypiresies-politikis-prostasias-entos-tou-plaisiou-tou-koinonikou-organismou-tou-ekastote",
+    "platforma-geoprosvasis-diadiktyaki-pyli-komvos-gia-tin-syllogi-organosi-kai-diathesi-anoichton-geochorikon-dedomenon-gia-tous-dimous-tis-p-e-evrou",
+    "grigoro-internet-enischysi-epicheiriseon-kai-noikokyrion-gia-tin-exasfalisi-psifiakis-syndesimotitas-yperypsilis-tachytitas-gia-tous-polites-kai-tous-koinoniko-oikonomikous-foreis-tis-p-e-evrou",
+    "3-diktya-zois-anavathmisi-pliroforiakou-systimatos-k-e-p",
+    "meleti-tilepikoinoniakon-diktyon-evrou",
+    "ergasies-anavathmisis-i-m-kai-exoterikis-perifraxis-tou-g-n-didymoteichou",
+    "nea-erga-parakolouthisi-apo-gianni-laskaraki",
+    "limani-thermon",
+    "zeolithos",
+    "oreines-diadromes-samothrakis",
+    "kataskevi-egkatastaseon-alieon-kai-oikiskon-sto-delta-tou-evrou",
+    "ekpaideftika-programmata-gia-tin-protovathmia-kai-ti-defterovathmia-ekpaidefsi",
+    "ergastirio-katagrafis-paradosiakis-architektonikis-metaxadon-evrou",
+    "ekpaideftikes-draseis-sto-plaisio-tou-panelliniou-festival-theatrou-neas-orestiadas-pou-ylopoieitai-apo-to-theatriko-ergastiri-dionysos",
+    "festival-metaxiou-sto-soufli",
+    "diktyo-foreon-politismou-tourismou-agrodiatrofis-evros-politismou",
+    "anaskafi-prostasia-kai-anadeixi-apolithomenon-kormon-tou-apolithomenou-dasous-evrou-se-perioches-tou-dimou-soufliou"
+  ],
+  "wp": {
+    "id": 250,
+    "link": "https://kipseli.eu/program/evros-meta/",
+    "date": "2024-10-21T12:44:32",
+    "modified": "2025-05-26T13:47:49",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": null
+}

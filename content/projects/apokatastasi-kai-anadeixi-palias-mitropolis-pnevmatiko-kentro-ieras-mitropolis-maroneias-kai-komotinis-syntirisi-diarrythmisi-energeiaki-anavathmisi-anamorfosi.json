@@ -1,0 +1,53 @@
+{
+  "id": 557,
+  "slug": "apokatastasi-kai-anadeixi-palias-mitropolis-pnevmatiko-kentro-ieras-mitropolis-maroneias-kai-komotinis-syntirisi-diarrythmisi-energeiaki-anavathmisi-anamorfosi",
+  "title": "Αποκατάσταση και ανάδειξη Παλιάς Μητρόπολης Πνευματικό Κέντρο Ιεράς Μητρόπολης Μαρωνείας και Κομοτηνής συντήρηση διαρρύθμιση ενεργειακή αναβάθμιση αναμόρφωση",
+  "program": "via-egnatia",
+  "funding_programme_terms": [
+    "«Ανατολική Μακεδονία - Θράκη» 2021-2027"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": true,
+    "tender": true,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": null,
+    "final_beneficiary": null,
+    "implementing_body": null,
+    "budget": null,
+    "timeline": null,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πράξη Ένταξης",
+      "url": "https://diavgeia.gov.gr/doc/Ρ5687ΛΒ-Κ4Ν?inline=true",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "«Ανατολική Μακεδονία - Θράκη» 2021-2027",
+    "final_beneficiary": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ ΚΑΙ ΘΡΑΚΗΣ",
+    "implementing_body": "ΠΕΡΙΦΕΡΕΙΑ ΑΝΑΤΟΛΙΚΗΣ ΜΑΚΕΔΟΝΙΑΣ ΚΑΙ ΘΡΑΚΗΣ",
+    "budget": "€548,459.14",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": 548459.14
+  },
+  "physical_object_html": "<p>Αποκατάσταση κτηρίου Παλαιάς Μητρόπολης- Πνευματικού Κέντρου Ιεράς Μητρόπολης Μαρωνείας και Κομοτηνής.<br/>\nΑναδιαρρύθμιση χώρων- ενεργειακή αναβάθμιση για την ανάδειξή του και την χρήση του ως Πνευματικό/Πολιτιστικό Κέντρο.</p>\n<p>Παραδοτέα πράξης:<br/>\nΠλήρως αναμορφωμένο, αποκαταστημένο και ενεργειακά αναβαθμισμένο το κτήριο της παλαιάς μητρόπολης.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 557,
+    "link": "https://kipseli.eu/ergo/apokatastasi-kai-anadeixi-palias-mitropolis-pnevmatiko-kentro-ieras-mitropolis-maroneias-kai-komotinis-syntirisi-diarrythmisi-energeiaki-anavathmisi-anamorfosi/",
+    "date": "2024-11-30T20:00:56",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [
+      3
+    ],
+    "money": [
+      47
+    ]
+  }
+}

@@ -1,0 +1,2344 @@
+{
+  "program_order": [
+    "politistiki-diadromi-archaion-theatron-ipeirou",
+    "trilogia-tis-attikis-athina-elefsina-lavrio",
+    "diadromi-fysis-kai-politismou-stereas-elladas-oidipous",
+    "via-egnatia",
+    "diadromi-fysis-kai-politismou-aitoloakarnanias",
+    "emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis",
+    "dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias",
+    "dimou-sikyonion-dimou-xylokastrou",
+    "oche-thessalias",
+    "oche-dimou-megalopolis",
+    "vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon",
+    "arta",
+    "ioannina",
+    "preveza",
+    "igoumenitsa",
+    "kerkyra",
+    "mesolongi-xiromero"
+  ],
+  "nodes": [
+    {
+      "depth": 0,
+      "id": "5cee482",
+      "parent": "",
+      "kind": "container"
+    },
+    {
+      "depth": 1,
+      "id": "5e6fc9e",
+      "parent": "5cee482",
+      "kind": "container"
+    },
+    {
+      "depth": 2,
+      "id": "a50ed99",
+      "parent": "5e6fc9e",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Το Μέλλον της Διαφάνειας και της Ανοιχτής Διακυβέρνησης"
+    },
+    {
+      "depth": 2,
+      "id": "351cc9a",
+      "parent": "5e6fc9e",
+      "kind": "text-editor.default",
+      "html": "<p>Η Κυψέλη είναι ένα ανοιχτό παρατηρητήριο που αποτυπώνει και επικαιροποιεί την πρόοδο όλων των έργων και των δράσεων των πολιτιστικών διαδρομών, με τις οποίες το Σωματείο ΔΙΑΖΩΜΑ διατηρεί πνευματικούς και επιχειρησιακούς δεσμούς.</p><p>Αποτελείται από δυο κύριες ενότητες: τα προγράμματα Ολοκληρωμένων Χωρικών Επενδύσεων (ΟΧΕ) και τα προγράμματα Βιώσιμης Αστικής Ανάπτυξης (ΒΑΑ).</p><p>Για κάθε πρόγραμμα ΟΧΕ ή ΒΑΑ υπάρχει σαφής και αναλυτική περιγραφή της μέχρι στιγμής προόδου, σύνδεσμοι που παραπέμπουν στη Στρατηγική (Masterplan), στη διαβούλευση, την τελική έγκρισή του, καθώς και πανόραμα των επιμέρους προσκλήσεων.</p><p>Στόχος της Κυψέλης είναι να παρέχει μια συγκεντρωτική και αξιόπιστη εικόνα της παρούσας κατάστασης, παραθέτοντας συγχρόνως όλα τα σχετικά με το κάθε πρόγραμμα σημαντικά έγγραφα (προσκλήσεις, εγκρίσεις προτάσεων κτλ).</p>"
+    },
+    {
+      "depth": 2,
+      "id": "216c482",
+      "parent": "5e6fc9e",
+      "kind": "container"
+    },
+    {
+      "depth": 3,
+      "id": "4435ec0",
+      "parent": "216c482",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Η Χάρτα των Προγραμμάτων:"
+    },
+    {
+      "depth": 3,
+      "id": "e7abc9b",
+      "parent": "216c482",
+      "kind": "icon-list.default",
+      "items": [
+        {
+          "text": "O.X.E.",
+          "icon": "e-font-icon-svg e-fas-circle",
+          "href": null
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "id": "0c2888e",
+      "parent": "216c482",
+      "kind": "icon-list.default",
+      "items": [
+        {
+          "text": "B.A.A.",
+          "icon": "e-font-icon-svg e-fas-circle",
+          "href": null
+        }
+      ]
+    },
+    {
+      "depth": 3,
+      "id": "90be5e6",
+      "parent": "216c482",
+      "kind": "icon-list.default",
+      "items": [
+        {
+          "text": "O.X.E. / B.A.A.",
+          "icon": "e-font-icon-svg e-fas-circle",
+          "href": null
+        }
+      ]
+    },
+    {
+      "depth": 2,
+      "id": "7a7e6ee",
+      "parent": "5e6fc9e",
+      "kind": "shortcode.default",
+      "text": ">",
+      "links": [
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-aitoloakarnanias/",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "https://kipseli.eu/program/dimou-sikyonion-dimou-xylokastrou/",
+        "#",
+        "https://kipseli.eu/program/oche-thessalias/",
+        "https://kipseli.eu/program/oche-thessalias/",
+        "https://kipseli.eu/program/oche-thessalias/",
+        "https://kipseli.eu/program/oche-thessalias/",
+        "#",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/evvoia-meta/",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/",
+        "https://kipseli.eu/program/via-egnatia/",
+        "https://kipseli.eu/program/evros-meta/",
+        "https://kipseli.eu/program/via-egnatia/",
+        "https://kipseli.eu/program/via-egnatia/",
+        "https://kipseli.eu/program/via-egnatia/",
+        "https://kipseli.eu/program/via-egnatia/",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+        "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+        "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+        "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+        "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
+        "#",
+        "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/",
+        "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/",
+        "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/",
+        "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "#",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/",
+        "#",
+        "#",
+        "https://kipseli.eu/program/trilogia-tis-attikis-athina-elefsina-lavrio/",
+        "#",
+        "https://kipseli.eu/program/mesolongi-xiromero/",
+        "https://kipseli.eu/program/arta/",
+        "https://kipseli.eu/program/ioannina/",
+        "https://kipseli.eu/program/preveza/",
+        "https://kipseli.eu/program/igoumenitsa/",
+        "https://kipseli.eu/program/vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon/"
+      ]
+    },
+    {
+      "depth": 0,
+      "id": "2ea0850",
+      "parent": "",
+      "kind": "container"
+    },
+    {
+      "depth": 1,
+      "id": "93ce67a",
+      "parent": "2ea0850",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Συνοπτική Λίστα των Ο.Χ.Ε. και των Β.Α.Α. και της πορείας εξέλιξης τους"
+    },
+    {
+      "depth": 1,
+      "id": "ba5e480",
+      "parent": "2ea0850",
+      "kind": "taxonomy-filter.default",
+      "text": "O.Χ.Ε. Β.Α.Α. Όλα τα Προγράμματα"
+    },
+    {
+      "depth": 1,
+      "id": "d388ba2",
+      "parent": "2ea0850",
+      "kind": "loop-grid.post"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-254",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-254",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Διαδρομή στα Αρχαία Θέατρα, στη Φύση και στον Πολιτισμό στην Ήπειρο"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/politistiki-diadromi-archaion-theatron-ipeirou/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-251",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/trilogia-tis-attikis-athina-elefsina-lavrio/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-251",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Τριλογία της Αττικής : Αθήνα – Ελευσίνα – Λαύριο"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/trilogia-tis-attikis-athina-elefsina-lavrio/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-253",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-253",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Διαδρομή Φύσης και Πολιτισμού Στερεάς Ελλάδας “ΟΙΔΙΠΟΥΣ”"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-stereas-elladas-oidipous/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-249",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/via-egnatia/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-249",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Πολιτιστική διαδρομή της Εγνατίας Οδού (Via Egnatia)"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/via-egnatia/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-248",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-aitoloakarnanias/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-248",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Διαδρομή Φύσης και Πολιτισμού Αιτωλοακαρνανίας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-aitoloakarnanias/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-246",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-246",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "O.X.E. Εμβληματικών Διαδρομών / Περιβάλλον και Πολιτισμός της Περιφέρειας Κρήτης"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/emvlimatikon-diadromon-perivallon-kai-politismos-tis-perifereias-kritis/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-244",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-244",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "O.X.E. Λιμνών και Ποταμών Δυτικής Μακεδονίας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-242",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/dimou-sikyonion-dimou-xylokastrou/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-242",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Ο.Χ.Ε. Δήμου Σικυωνίων – Δήμου Ξυλοκάστρου – Ευρωστίνης"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/dimou-sikyonion-dimou-xylokastrou/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1069",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/oche-thessalias/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-1069",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Ο.Χ.Ε. Θεσσαλίας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/oche-thessalias/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-804",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/oche-dimou-megalopolis/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-804",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Ο.Χ.Ε. Δήμου Μεγαλόπολης"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/oche-dimou-megalopolis/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-1021",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-1021",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. των Δήμων Λεβαδέων, Θηβαίων και Αλιάρτου Θεσπιέων"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/vaa-ton-dimon-levadeon-thivaion-kai-aliartou-thespieon/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-267",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/arta/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-267",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. ‘Αρτας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/arta/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-266",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/ioannina/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-266",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. Ιωαννίνων"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/ioannina/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-265",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/preveza/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-265",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. Πρέβεζας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/preveza/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-264",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/igoumenitsa/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-264",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. Ηγουμενίτσας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/igoumenitsa/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "77db9475",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "45376d28",
+      "parent": "77db9475",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-257",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/kerkyra/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-257",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Β.Α.Α. Κέρκυρας"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/kerkyra/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    },
+    {
+      "depth": 2,
+      "id": "e-loop-item-256",
+      "parent": "d388ba2",
+      "kind": "loop-item",
+      "href": "https://kipseli.eu/program/mesolongi-xiromero/"
+    },
+    {
+      "depth": 3,
+      "id": "14bd2d29",
+      "parent": "e-loop-item-256",
+      "kind": "container"
+    },
+    {
+      "depth": 4,
+      "id": "709e50fe",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "4b3103b9",
+      "parent": "709e50fe",
+      "kind": "heading.default",
+      "tag": "h2",
+      "text": "Ο.Χ.Ε. Μεσολογγιου – Ξηρομεριου"
+    },
+    {
+      "depth": 5,
+      "id": "4d783c5c",
+      "parent": "709e50fe",
+      "kind": "button.default",
+      "text": "δείτε αναλυτικά",
+      "href": "https://kipseli.eu/program/mesolongi-xiromero/"
+    },
+    {
+      "depth": 4,
+      "id": "4a978125",
+      "parent": "14bd2d29",
+      "kind": "container"
+    },
+    {
+      "depth": 5,
+      "id": "7661d244",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "24c04421",
+      "parent": "7661d244",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)"
+    },
+    {
+      "depth": 5,
+      "id": "e5f152d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "5854294e",
+      "parent": "e5f152d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα"
+    },
+    {
+      "depth": 5,
+      "id": "4c3a1b6d",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "3e2fc935",
+      "parent": "4c3a1b6d",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Δημόσια Διαβούλευση"
+    },
+    {
+      "depth": 5,
+      "id": "222a1450",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "da1971e",
+      "parent": "222a1450",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "737392b4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "2e452dbc",
+      "parent": "737392b4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Έγκριση Προγράμματος από την ΕΥΔ"
+    },
+    {
+      "depth": 5,
+      "id": "64ba1e4",
+      "parent": "4a978125",
+      "kind": "container"
+    },
+    {
+      "depth": 6,
+      "id": "a86b9e6",
+      "parent": "64ba1e4",
+      "kind": "heading.default",
+      "tag": "div",
+      "text": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους"
+    }
+  ]
+}

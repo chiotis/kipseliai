@@ -1,0 +1,48 @@
+{
+  "id": 1047,
+  "slug": "paremvaseis-perivallontikis-anavathmisis-paraktion-kai-parochthion-periochon-dimou-igoumenitsas",
+  "title": "Παρεμβάσεις περιβαλλοντικής αναβάθμισης παράκτιων και παρόχθιων περιοχών Δήμου Ηγουμενίτσας",
+  "program": "igoumenitsa",
+  "funding_programme_terms": [
+    "ΒΑΑ Ηγουμενίτσας"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "ΒΑΑ Ηγουμενίτσας",
+    "final_beneficiary": "Δήμος Ηγουμενίτσας",
+    "implementing_body": "Δήμος Ηγουμενίτσας",
+    "budget": "€5,000,000.00",
+    "timeline": "Η δημοπρασία εκτιμάται ότι θα λάβει χώρα εντός του έτους 2027 (εκτιμώμενος χρόνος μέχρι την υπογραφή σύμβασης: 6 μήνες). Ο προβλεπόμενος χρόνος ολοκλήρωσης των εργασιών ανέρχεται σε 21 μήνες.",
+    "budget_eur": 5000000.0
+  },
+  "physical_object_html": "<p>Η περιοχή παρέμβασης η οποία ανέρχεται σε 50.000,00μ2 περίπου, αφορά στο κέντρο της πόλης και στους περιαστικούς οικισμούς (1η, 2η, 3η, 5η και 7η Πολεοδομική Ενότητα Ηγουμενίτσας). Το αντικείμενο αφορά α) σε έργα ανάπλασης του παράκτιου μετώπου της Ηγουμενίτσας (βόρειο παραλιακό πάρκο, παλιές εγκαταστάσεις λιμένα, κ.α.) με έμφαση στην επέκταση του δικτύου ποδηλατοδρόμων, την ενσωμάτωση ΜΜΜ και τη δημιουργία οργανωμένων χώρων στάθμευσης και β) στην αξιοποίηση των παρόχθιων περιοχών των ρεμάτων που έχουν διευθετηθεί, ώστε να αποτελέσουν μέρος του δικτύου πεζών και ποδηλάτων προκειμένου να συνδεθούν οι περιαστικοί οικισμοί με το κέντρο της πόλης.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 1047,
+    "link": "https://kipseli.eu/ergo/paremvaseis-perivallontikis-anavathmisis-paraktion-kai-parochthion-periochon-dimou-igoumenitsas/",
+    "date": "2025-04-26T12:03:30",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [
+      5,
+      27
+    ],
+    "money": [
+      76
+    ]
+  }
+}

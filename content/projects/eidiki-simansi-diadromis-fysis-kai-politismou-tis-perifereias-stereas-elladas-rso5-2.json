@@ -1,0 +1,53 @@
+{
+  "id": 1223,
+  "slug": "eidiki-simansi-diadromis-fysis-kai-politismou-tis-perifereias-stereas-elladas-rso5-2",
+  "title": "Ειδική Σήμανση Διαδρομής Φύσης και Πολιτισμού της Περιφέρειας Στερεάς Ελλάδας (RSO5.2)",
+  "program": "diadromi-fysis-kai-politismou-stereas-elladas-oidipous",
+  "funding_programme_terms": [
+    "Πολιτιστική - Περιβαλλοντική - Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας (OXE ΟΙΔΙΠΟΥΣ)"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": true,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://www.stereaellada.gr/sites/default/files/field/file/prosklisi/2025-09/Πρ_76_ΟΧΕ ΠΟΛ_ΨΡΗΨ7ΛΗ-ΝΦΛ.pdf",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "Πολιτιστική - Περιβαλλοντική - Τουριστική Διαδρομή Περιφέρειας Στερεάς Ελλάδας (OXE ΟΙΔΙΠΟΥΣ)",
+    "final_beneficiary": "Φορέας Υλοποίησης:",
+    "implementing_body": "",
+    "budget": "€136,000.00",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": 136000.0
+  },
+  "physical_object_html": "<p>Η δράση αφορά στη διαμόρφωση ενός πλήρους και επώνυμου «προϊόντος» πολιτιστικού τουρισμού, ώστε να αναδειχθούν τα αξιοθέατα της Περιφέρειας, τα οποία εν πολλοίς παραμένουν άγνωστα στο μέσο επισκέπτη Έλληνα ή ξένο και να προσελκυστούν δυνητικοί τουρίστες και επισκέπτες και κυρίως τουρίστες ειδικών ενδιαφερόντων. Το προτεινόμενο έργο αφορά στην εγκατάσταση ειδικής σήμανσης καθοδήγησης των επισκεπτών της Περιφέρειας προς τους επτά Πόλους μείζονος πολιτιστικού ενδιαφέροντος καθώς και προς τους κυριότερους μεμονωμένους προορισμούς ενδιαφέροντος<br/>\nφύσης και πολιτισμού που σχετίζονται με τις διαδρομές πρόσβασης προς και μεταξύ των επτά πόλων.</p>",
+  "purpose_html": "",
+  "wp": {
+    "id": 1223,
+    "link": "https://kipseli.eu/ergo/eidiki-simansi-diadromis-fysis-kai-politismou-tis-perifereias-stereas-elladas-rso5-2/",
+    "date": "2025-10-02T14:10:37",
+    "modified": "2025-10-02T15:48:41",
+    "categories": [
+      3
+    ],
+    "money": [
+      49
+    ]
+  }
+}

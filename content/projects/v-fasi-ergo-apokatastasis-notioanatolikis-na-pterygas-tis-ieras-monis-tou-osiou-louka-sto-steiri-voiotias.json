@@ -1,0 +1,45 @@
+{
+  "id": 983,
+  "slug": "v-fasi-ergo-apokatastasis-notioanatolikis-na-pterygas-tis-ieras-monis-tou-osiou-louka-sto-steiri-voiotias",
+  "title": "Β’ ΦΑΣΗ Έργο αποκατάστασης Νοτιοανατολικής (ΝΑ) Πτέρυγας της Ιεράς Μονής του Οσίου Λουκά στο Στείρι Βοιωτίας",
+  "program": null,
+  "funding_programme_terms": [
+    "ΠεΠ «ΣΤΕΡΕΑ ΕΛΛΑΔΑ 2021-2027»"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": false,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "ΠεΠ «ΣΤΕΡΕΑ ΕΛΛΑΔΑ 2021-2027»",
+    "final_beneficiary": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
+    "implementing_body": "ΥΠΟΥΡΓΕΙΟ ΠΟΛΙΤΙΣΜΟΥ",
+    "budget": "€5,000,000.00",
+    "timeline": "Ημερομηνία Έναρξης Δράσης: 1ο εξάμηνο του 2024 Ημερομηνία Λήξης Δράσης: 2ο εξάμηνο του 2027 Χρονική Διάρκεια Υλοποίησης: 48 μήνες",
+    "budget_eur": 5000000.0
+  },
+  "physical_object_html": "",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 983,
+    "link": "https://kipseli.eu/ergo/v-fasi-ergo-apokatastasis-notioanatolikis-na-pterygas-tis-ieras-monis-tou-osiou-louka-sto-steiri-voiotias/",
+    "date": "2025-04-24T16:13:07",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [],
+    "money": [
+      51
+    ]
+  }
+}

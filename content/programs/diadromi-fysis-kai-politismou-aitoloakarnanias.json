@@ -1,0 +1,99 @@
+{
+  "id": 248,
+  "slug": "diadromi-fysis-kai-politismou-aitoloakarnanias",
+  "title": "Διαδρομή Φύσης και Πολιτισμού Αιτωλοακαρνανίας",
+  "category": "oxe",
+  "category_label": "O.Χ.Ε.",
+  "intro_html": "<p>Το Σωματείο «ΔΙΑΖΩΜΑ» προτείνει το σχεδιασμό ενός ολιστικού προγράμματος πολιτιστικού τουρισμού, τη «Διαδρομή Φύσης και Πολιτισμού της Αιτωλοακαρνανίας», με συνεκτικό στοιχείο τα αρχαία θέατρα και τους υδάτινους φυσικούς πόρους της. Ο στόχος της πρότασης είναι η ολιστική ανάδειξη, η προβολή και η διαχείριση της πολιτιστικής και φυσικής κληρονομιάς της Αιτωλοακαρνανίας ως επώνυμου προϊόντος πολιτιστικού τουρισμού και η σύνδεση των μνημείων της με την τοπική παραγωγή και επιχειρηματικότητα.</p>\n<p>Το πρόγραμμα της Ολοκληρωμένης Χωρικής Επένδυσης (Ο.Χ.Ε.) – «Διαδρομή Φύσης &amp; Πολιτισμού Αιτωλοακαρνανίας» εντάχθηκε στο Επιχειρησιακό Πρόγραμμα Δυτικής Ελλάδας 2021-2027.</p>",
+  "steps": [
+    {
+      "n": 1,
+      "key": "masterplan",
+      "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/αρχικο-MASTER-PLAN.pdf",
+          "file": "/wp-content/uploads/2024/10/αρχικο-MASTER-PLAN.pdf"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "key": "invitation",
+      "title": "Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/ΠΡΟΣΚΛΗΣΗ-ΟΧΕ_ΦΠ.pdf",
+          "file": "/wp-content/uploads/2024/10/ΠΡΟΣΚΛΗΣΗ-ΟΧΕ_ΦΠ.pdf"
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "key": "consultation",
+      "title": "Δημόσια Διαβούλευση",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://oxe-diadromi.gr/",
+          "file": null
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "key": "submission",
+      "title": "Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/TEYXOS_OXE_DIADROMI_v9.pdf",
+          "file": "/wp-content/uploads/2024/10/TEYXOS_OXE_DIADROMI_v9.pdf"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "key": "approval",
+      "title": "Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ",
+      "status": "done",
+      "note": null,
+      "links": [
+        {
+          "label": null,
+          "url": "https://kipseli.eu/wp-content/uploads/2024/10/Apofasi_Egkrisis.pdf",
+          "file": "/wp-content/uploads/2024/10/Apofasi_Egkrisis.pdf"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "key": "calls",
+      "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
+      "status": "done",
+      "note": "Δείτε παρακάτω τα Έργα και τις Δράσεις",
+      "links": []
+    }
+  ],
+  "projects": [],
+  "wp": {
+    "id": 248,
+    "link": "https://kipseli.eu/program/diadromi-fysis-kai-politismou-aitoloakarnanias/",
+    "date": "2024-10-21T12:43:47",
+    "modified": "2026-02-10T13:41:35",
+    "categories": [
+      3
+    ]
+  },
+  "home_order": 5
+}

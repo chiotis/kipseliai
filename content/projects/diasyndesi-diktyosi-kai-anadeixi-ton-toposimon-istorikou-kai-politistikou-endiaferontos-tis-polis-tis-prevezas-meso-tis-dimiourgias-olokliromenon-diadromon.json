@@ -1,0 +1,44 @@
+{
+  "id": 1012,
+  "slug": "diasyndesi-diktyosi-kai-anadeixi-ton-toposimon-istorikou-kai-politistikou-endiaferontos-tis-polis-tis-prevezas-meso-tis-dimiourgias-olokliromenon-diadromon",
+  "title": "Διασύνδεση, δικτύωση και ανάδειξη των τοπόσημων ιστορικού και πολιτιστικού ενδιαφέροντος της πόλης της Πρέβεζας, μέσω της δημιουργίας ολοκληρωμένων διαδρομών",
+  "program": "preveza",
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "ΔΗΜΟΣ ΠΡΕΒΕΖΑΣ",
+    "budget": "€700,000.00",
+    "timeline": "Μελέτη: 12 μήνες, Έργο: 12 μήνες",
+    "budget_eur": 700000.0
+  },
+  "physical_object_html": "<p>Ανάδειξη σημαντικών τοπόσημων ιστορικού και πολιτιστικού ενδιαφέροντος της πόλης με την δημιουργία διαδρομής, η οποία σε όλη την διαδρομή θα διαμορφωθεί κατάλληλα η διαδρομή και ο περιβάλλον χώρος και σε κάθε σημείο θα υπάρχει πληροφόρηση για τον επισκέπτη-τουρίστα.<br/>\nΘα συνοδεύεται από εφαρμογή για κινητά και σταθερό υπολογιστή η οποία θα παρέχει ηλεκτρονικά πληροφορίες με το σκανάρισμα qr code.<br/>\nΕπίσης η διαδρομή θα καλύπτεται από ασύρματο δίκτυο wifi έτσι ώστε οι επισκέπτες και οι περιηγητές να μπορούν να χρησιμοποιούν το διαδίκτυο κατά την περιήγησή τους.</p>",
+  "purpose_html": "<p>Ανάδειξη της Ιστορικής και πολιτιστικής ταυτότητας της πόλης , η προσέλκυση<br/>\nεπισκεπτών και τουριστών και η ανάπτυξη μορφών τουρισμού</p>",
+  "wp": {
+    "id": 1012,
+    "link": "https://kipseli.eu/ergo/diasyndesi-diktyosi-kai-anadeixi-ton-toposimon-istorikou-kai-politistikou-endiaferontos-tis-polis-tis-prevezas-meso-tis-dimiourgias-olokliromenon-diadromon/",
+    "date": "2025-04-25T21:35:14",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [
+      5,
+      27
+    ],
+    "money": []
+  }
+}

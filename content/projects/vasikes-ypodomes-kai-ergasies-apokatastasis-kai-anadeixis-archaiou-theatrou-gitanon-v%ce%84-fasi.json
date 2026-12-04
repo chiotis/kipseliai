@@ -1,0 +1,54 @@
+{
+  "id": 693,
+  "slug": "vasikes-ypodomes-kai-ergasies-apokatastasis-kai-anadeixis-archaiou-theatrou-gitanon-v%ce%84-fasi",
+  "title": "Βασικές υποδομές και εργασίες αποκατάστασης και ανάδειξης αρχαίου θεάτρου Γιτάνων (Β΄ φάση)",
+  "program": "politistiki-diadromi-archaion-theatron-ipeirou",
+  "funding_programme_terms": [
+    "ΟΧΕ ΗΠΕΙΡΟΥ"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": false
+  },
+  "documents": [
+    {
+      "label": "Πρόσκληση Υποβολής Προτάσεων",
+      "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
+      "file": null
+    }
+  ],
+  "identity": {
+    "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
+    "final_beneficiary": "ΕΦΑ ΘΕΣΠΡΩΤΙΑΣ",
+    "implementing_body": "ΕΦΑ ΘΕΣΠΡΩΤΙΑΣ",
+    "budget": "€2,000,000.00",
+    "timeline": "2024-2029",
+    "budget_eur": 2000000.0
+  },
+  "physical_object_html": "<p>Στο αρχαίο θέατρο Γιτάνων έχει αποπερατωθεί η αποκατάσταση των τριών κεντρικών κερκίδων του κάτω κοίλου, που αποτελούσε το κύριο φυσικό αντικείμενο του ενταγμένου στο Πρόγραμμα Ήπειρος 2014-2020 έργου “Βασικές υποδομές και εργασίες αποκατάστασης και ανάδειξης αρχαίου θεάτρου Γιτάνων – Α΄ Φάση”. Στο πλαίσιο του ίδιου έργου βρίσκονται σε εξέλιξη εργασίες εγκατάστασης βασικών υποδομών και στερέωσης του άνωθεν του θεάτρου αρχαίου τείχους.<br/>\nΩς νέο έργο προτείνεται να ολοκληρωθεί η αποκατάσταση του συνόλου του κοίλου του θεάτρου καθώς και να συμπληρωθούν οι βασικές υποδομές του, κυρίως όσον αφορά την αποστράγγιση – αντιπλημμυρική προστασία και την προσβασιμότητα.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 693,
+    "link": "https://kipseli.eu/ergo/vasikes-ypodomes-kai-ergasies-apokatastasis-kai-anadeixis-archaiou-theatrou-gitanon-v%ce%84-fasi/",
+    "date": "2025-02-18T11:40:25",
+    "modified": "2026-01-27T11:35:11",
+    "categories": [
+      3,
+      27
+    ],
+    "money": [
+      54
+    ]
+  }
+}

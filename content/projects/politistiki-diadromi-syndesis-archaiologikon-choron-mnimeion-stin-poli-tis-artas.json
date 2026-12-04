@@ -1,0 +1,48 @@
+{
+  "id": 1013,
+  "slug": "politistiki-diadromi-syndesis-archaiologikon-choron-mnimeion-stin-poli-tis-artas",
+  "title": "Πολιτιστική Διαδρομή Σύνδεσης Αρχαιολογικών Χώρων & Μνημείων στην Πόλη της Άρτας",
+  "program": "arta",
+  "funding_programme_terms": [
+    "ΒΑΑ ΑΡΤΑΣ"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": true,
+    "final_beneficiary": true,
+    "implementing_body": true,
+    "budget": true,
+    "timeline": true,
+    "study": true
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "ΒΑΑ ΑΡΤΑΣ",
+    "final_beneficiary": "Δήμος Αρταίων",
+    "implementing_body": "Δήμος Αρταίων",
+    "budget": "€6,000,000.00",
+    "timeline": "Οριστική μελέτη , Τεύχη Δημοπράτησης έως τέλος Φεβρουαρίου 2023",
+    "budget_eur": 6000000.0
+  },
+  "physical_object_html": "<p>Το πλούσιο πολιτιστικό απόθεμα της Άρτας και η γραμμική ανάπτυξη αυτού μέσα στην πόλη, δημιουργεί<br/>\nτις προϋποθέσεις και την ανάγκη ανάπτυξης μιας πολιτιστικής διαδρομής που να καλύπτει τις ανάγκες των<br/>\nτεσσάρων (4) ροών α) της πεζής μετακίνησης με έμφαση στα ΑμεΑ, β) της κίνησης του ποδηλάτου με<br/>\nανάπτυξη δικτύου ποδηλατοδρόμων, γ) των αυτοκινήτων και δ) της αστικής συγκοινωνίας – λεωφορείων, σε<br/>\nσυνδυασμό με τη σύνδεσή τους με τους δημοτικούς χώρους στάθμευσης. Παράλληλα με τις παρεμβάσεις<br/>\nαστικής κινητικότητας θα περιλαμβάνονται και σημειακές αρχιτεκτονικές Θα περιλαμβάνει το Κύριο Υποέργο<br/>\n1 του έργου και το Υποέργο 2 Απαλλοτριώσεις.</p>",
+  "purpose_html": "<p>Υπό Διαμόρφωση</p>",
+  "wp": {
+    "id": 1013,
+    "link": "https://kipseli.eu/ergo/politistiki-diadromi-syndesis-archaiologikon-choron-mnimeion-stin-poli-tis-artas/",
+    "date": "2025-04-25T21:46:53",
+    "modified": "2025-06-03T08:05:39",
+    "categories": [
+      5,
+      27
+    ],
+    "money": [
+      59
+    ]
+  }
+}

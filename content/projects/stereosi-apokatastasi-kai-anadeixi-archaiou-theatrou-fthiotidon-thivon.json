@@ -1,0 +1,43 @@
+{
+  "id": 1215,
+  "slug": "stereosi-apokatastasi-kai-anadeixi-archaiou-theatrou-fthiotidon-thivon",
+  "title": "Στερέωση αποκατάσταση και ανάδειξη αρχαίου θεάτρου Φθιωτίδων Θηβών",
+  "program": null,
+  "funding_programme_terms": [],
+  "stages": {
+    "maturation": true,
+    "inclusion": false,
+    "tender": false,
+    "works": false,
+    "completion": false
+  },
+  "maturation_checks": {
+    "physical_object": false,
+    "final_beneficiary": false,
+    "implementing_body": false,
+    "budget": false,
+    "timeline": false,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "Τελικός Δικαιούχος:",
+    "final_beneficiary": "",
+    "implementing_body": "Προϋπολογισμός Έργου:",
+    "budget": "",
+    "timeline": "Σκοπιμότητα / Αποτελέσματα / Ωφελούμενοι",
+    "budget_eur": null
+  },
+  "physical_object_html": "",
+  "purpose_html": "",
+  "wp": {
+    "id": 1215,
+    "link": "https://kipseli.eu/ergo/stereosi-apokatastasi-kai-anadeixi-archaiou-theatrou-fthiotidon-thivon/",
+    "date": "2025-06-03T16:42:57",
+    "modified": "2025-06-03T16:42:57",
+    "categories": [
+      3
+    ],
+    "money": []
+  }
+}

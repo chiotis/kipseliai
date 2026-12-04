@@ -1,0 +1,49 @@
+{
+  "id": 710,
+  "slug": "meleti-tilepikoinoniakon-diktyon-evrou",
+  "title": "Μελέτη Τηλεπικοινωνιακών Δικτύων Έβρου",
+  "program": "evros-meta",
+  "funding_programme_terms": [
+    "ΧΟΡΗΓΙΑ"
+  ],
+  "stages": {
+    "maturation": true,
+    "inclusion": true,
+    "tender": true,
+    "works": true,
+    "completion": true
+  },
+  "maturation_checks": {
+    "physical_object": null,
+    "final_beneficiary": null,
+    "implementing_body": null,
+    "budget": null,
+    "timeline": null,
+    "study": false
+  },
+  "documents": [],
+  "identity": {
+    "funding_programme": "ΧΟΡΗΓΙΑ",
+    "final_beneficiary": "Ειδική Επιτροπή για την κατάρτιση Ειδικού Αναπτυξιακού Προγράμματος για τον Έβρο",
+    "implementing_body": "ΣΩΜΑΤΕΙΟ ΔΙΑΖΩΜΑ",
+    "budget": "€15,000.00",
+    "timeline": "11/2024",
+    "budget_eur": 15000.0
+  },
+  "physical_object_html": "<p>Η Μελέτη θα καταγράψει την υφιστάμενη κατάσταση του τηλεπικοινωνιακού δικτύου (παροχή υπηρεσιών υψηλής χωρητικότητας) των δήμων Ορεστιάδας, Διδυμοτείχου, Σουφλίου και Σαμοθράκης, τις μελλοντικές παρεμβάσεις του κράτους στα δίκτυο υποδομών της περιοχής και θα κάνει προτάσεις για την άμεση εξασφάλιση ψηφιακής συνδεσιμότητας υπερυψηλής ταχύτητας για τους πολίτες και τους κοινωνικο-οικονομικούς φορείς.</p>",
+  "purpose_html": "<p>Σκοπός της μελέτης είναι η καταγραφή της υφιστάμενης κατάστασης για την ωρίμανση της δράσης Πρόγραμμα ΕΒΡΟΣ ΝΕΤ: Γρήγορο Internet, για την εξασφάλιση ψηφιακής συνδεσιμότητας υπερυψηλής ταχύτητας για τους πολίτες και τους κοινωνικο-οικονομικούς φορείς.</p>",
+  "wp": {
+    "id": 710,
+    "link": "https://kipseli.eu/ergo/meleti-tilepikoinoniakon-diktyon-evrou/",
+    "date": "2025-02-18T15:32:46",
+    "modified": "2025-06-03T08:05:40",
+    "categories": [
+      37,
+      27,
+      39
+    ],
+    "money": [
+      38
+    ]
+  }
+}
