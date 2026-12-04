@@ -68,7 +68,7 @@
       "n": 6,
       "key": "calls",
       "title": "Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους",
-      "status": "pending",
+      "status": "done",
       "note": null,
       "links": []
     }
@@ -78,7 +78,7 @@
     "id": 244,
     "link": "https://kipseli.eu/program/dytiki-makedonia-limnon-kai-potamon-dytikis-makedonias/",
     "date": "2024-10-21T12:42:06",
-    "modified": "2026-01-13T12:19:34",
+    "modified": "2026-12-04T17:36:38",
     "categories": [
       3
     ]
