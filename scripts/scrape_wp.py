@@ -13,8 +13,9 @@ Output (relative to the repository root):
   content/theatres/<slug>.json
   content/pages/home.json, content/pages/glossari.json, content/pages/theatres.json
   content/taxonomies.json, content/media.json
-  migration/snapshot/...            raw HTML and CSS, for the exact-copy front end
-  migration/uploads/...             media-library files under their original paths
+  migration/snapshot/pages/...      raw HTML of every page, for the exact-copy front end
+  public/wp-content/..., public/wp-includes/...
+                                    uploads, CSS, JS and fonts under their original paths
   migration/report.md               counts and anything that could not be read
 """
 from __future__ import annotations
@@ -35,6 +36,7 @@ BASE = "https://kipseli.eu"
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 MIG = ROOT / "migration"
+PUBLIC = ROOT / "public"
 UA = "kipseli-migration/1.0 (site owner migration script)"
 DOWNLOAD_LIMIT_MB = int(os.environ.get("DOWNLOAD_LIMIT_MB", "400"))
 
@@ -73,6 +75,10 @@ def rest_all(path: str, fields: str | None = None) -> list[dict]:
             break
         page += 1
     return out
+
+
+def wslug(wp: dict) -> str:
+    return unquote(wp["slug"])
 
 
 def write_json(path: Path, data) -> None:
@@ -293,7 +299,7 @@ def parse_program(soup: BeautifulSoup, wp: dict, cats: dict) -> dict:
             status, box = "pending", el(root, pend_id)
         else:
             status, box = "unknown", None
-            problems.append(f"program {wp['slug']}: step {i} ({key}) has no known element ({sorted(present)})")
+            problems.append(f"program {wslug(wp)}: step {i} ({key}) has no known element ({sorted(present)})")
         title, note, links = "", None, []
         if box is not None:
             heads = [text_of(h) for h in box.select(".elementor-heading-title")]
@@ -314,7 +320,7 @@ def parse_program(soup: BeautifulSoup, wp: dict, cats: dict) -> dict:
             projects.append(s)
     return {
         "id": wp["id"],
-        "slug": wp["slug"],
+        "slug": wslug(wp),
         "title": text_of(el(root, "993da3d")) or BeautifulSoup(wp["title"]["rendered"], "lxml").get_text(),
         "category": cats.get(wp["categories"][0], {}).get("slug") if wp.get("categories") else None,
         "category_label": label,
@@ -350,7 +356,7 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
             stages[key] = False
         else:
             stages[key] = None
-            problems.append(f"project {wp['slug']}: stage {key} has no known element ({sorted(present)})")
+            problems.append(f"project {wslug(wp)}: stage {key} has no known element ({sorted(present)})")
     checks = {}
     for key, label, yes_id, no_id in PROJECT_CHECKS:
         if el(root, yes_id) is not None:
@@ -362,7 +368,7 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
     known_ids = {x for _, _, a, b in PROJECT_CHECKS for x in (a, b) if x}
     for w in root.select(".elementor-element-f8eee9d .elementor-widget-icon-list"):
         if w.get("data-id") not in known_ids:
-            problems.append(f"project {wp['slug']}: unknown checklist item {w.get('data-id')} '{text_of(w)}'")
+            problems.append(f"project {wslug(wp)}: unknown checklist item {w.get('data-id')} '{text_of(w)}'")
     docs = []
     for a in root.select(".elementor-element-ed7af6a a.elementor-button"):
         href = unquote(a["href"]) if a.get("href") else None
@@ -376,7 +382,7 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
     purpose = el(root, "af7ae75")
     return {
         "id": wp["id"],
-        "slug": wp["slug"],
+        "slug": wslug(wp),
         "title": text_of(el(root, "a9886dd")) or BeautifulSoup(wp["title"]["rendered"], "lxml").get_text(),
         "program": slug_from(program_link["href"]) if program_link else None,
         "funding_programme_terms": [money[m]["name"] for m in wp.get("money", []) if m in money],
@@ -400,14 +406,14 @@ def parse_theatre(soup: BeautifulSoup, wp: dict) -> dict:
             glance[key] = False
         else:
             glance[key] = None
-            problems.append(f"theatre {wp['slug']}: glance cell {key} has no known element")
+            problems.append(f"theatre {wslug(wp)}: glance cell {key} has no known element")
     status = el(root, "f1ec8bc")
     nxt = el(root, "787d70a")
     more = el(root, "1b953be")
     more_a = more.find("a") if more else None
     return {
         "id": wp["id"],
-        "slug": wp["slug"],
+        "slug": wslug(wp),
         "title": BeautifulSoup(wp["title"]["rendered"], "lxml").get_text(),
         "at_a_glance": glance,
         "status_html": clean_html(status.select_one(".elementor-widget-container") or status) if status else "",
@@ -440,6 +446,49 @@ def snapshot(url: str, html: str) -> None:
     dest.write_text(html, encoding="utf-8")
 
 
+ASSET_RE = re.compile(r"""(?:href|src)=['"](https://kipseli\.eu/(?:wp-content|wp-includes)/[^'"\s]+)['"]""")
+SRCSET_RE = re.compile(r"""srcset=['"]([^'"]+)['"]""")
+CSS_URL_RE = re.compile(r"""url\(\s*['"]?([^'")]+)['"]?\s*\)""")
+
+
+def asset_dest(url: str) -> Path:
+    return PUBLIC / unquote(urlparse(url).path).lstrip("/")
+
+
+def fetch_assets(pages) -> None:
+    todo: set[str] = set()
+    for h in pages:
+        todo |= {m.group(1) for m in ASSET_RE.finditer(h)}
+        for m in SRCSET_RE.finditer(h):
+            todo |= {part.strip().split(" ")[0] for part in m.group(1).split(",") if part.strip().startswith(BASE)}
+    seen: set[str] = set()
+    while todo:
+        u = todo.pop().split("?")[0].split("#")[0]
+        if u in seen or not u.startswith(BASE):
+            continue
+        seen.add(u)
+        dest = asset_dest(u)
+        if dest.exists() and not u.endswith(".css"):
+            continue
+        r = get(u.replace(" ", "%20"))
+        if r.status_code != 200:
+            problems.append(f"asset {u}: HTTP {r.status_code}")
+            continue
+        body = r.content
+        if u.endswith(".css"):
+            text = r.text
+            for m in CSS_URL_RE.finditer(text):
+                ref = m.group(1)
+                if ref.startswith("data:"):
+                    continue
+                full = requests.compat.urljoin(u, ref)
+                if full.startswith(BASE):
+                    todo.add(full)
+            body = text.replace(BASE + "/", "/").encode("utf-8")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(body)
+
+
 def fetch_pages(urls: list[str]) -> dict[str, str]:
     def one(u: str) -> tuple[str, str]:
         r = get(u)
@@ -468,19 +517,8 @@ def main() -> int:
     for u, h in html.items():
         snapshot(u, h)
 
-    # CSS and fonts referenced by the pages, for the exact copy
-    css_urls = set()
-    for h in html.values():
-        for m in re.finditer(r"""<link[^>]+href=['"]([^'"]+\.css[^'"]*)['"]""", h):
-            css_urls.add(m.group(1).split("?")[0])
-    for cu in sorted(css_urls):
-        if not cu.startswith(BASE):
-            continue
-        r = get(cu)
-        if r.status_code == 200:
-            dest = MIG / "snapshot" / "assets" / unquote(urlparse(cu).path).lstrip("/")
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(r.content)
+    # CSS, JS, fonts and images referenced by the pages, under their original paths
+    fetch_assets(html.values())
 
     print("Parsing…", flush=True)
     for d in ("programs", "projects", "theatres", "pages"):
@@ -488,13 +526,13 @@ def main() -> int:
             f.unlink()
     prog_out = {}
     for p in programs:
-        prog_out[p["slug"]] = parse_program(BeautifulSoup(html[p["link"]], "lxml"), p, cats)
+        prog_out[wslug(p)] = parse_program(BeautifulSoup(html[p["link"]], "lxml"), p, cats)
     proj_out = {}
     for e in ergo:
-        proj_out[e["slug"]] = parse_project(BeautifulSoup(html[e["link"]], "lxml"), e, money)
+        proj_out[wslug(e)] = parse_project(BeautifulSoup(html[e["link"]], "lxml"), e, money)
     th_out = {}
     for t in theatres:
-        th_out[t["slug"]] = parse_theatre(BeautifulSoup(html[t["link"]], "lxml"), t)
+        th_out[wslug(t)] = parse_theatre(BeautifulSoup(html[t["link"]], "lxml"), t)
 
     # home page: program order and the full widget list (chart, hero)
     home_url = f"{BASE}/"
@@ -548,7 +586,7 @@ def main() -> int:
     for row in media_rows:
         if not row["path"]:
             continue
-        dest = MIG / "uploads" / row["path"].lstrip("/").removeprefix("wp-content/uploads/")
+        dest = PUBLIC / row["path"].lstrip("/")
         if dest.exists():
             total += dest.stat().st_size
             continue

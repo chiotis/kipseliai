@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "kipseli-migration-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add content migration
+          git add content migration public
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Scrape kipseli.eu into content JSON"
           git push
