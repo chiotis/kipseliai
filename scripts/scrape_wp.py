@@ -60,7 +60,19 @@ def get(url: str, **kw) -> requests.Response:
     raise RuntimeError("unreachable")
 
 
+OFFLINE = "--offline" in sys.argv  # re-parse saved REST data and HTML snapshots, no network
+
+
 def rest_all(path: str, fields: str | None = None) -> list[dict]:
+    cache = MIG / "rest" / f"{path}.json"
+    if OFFLINE:
+        return json.loads(cache.read_text(encoding="utf-8"))
+    out = _rest_all(path, fields)
+    write_json(cache, out)
+    return out
+
+
+def _rest_all(path: str, fields: str | None = None) -> list[dict]:
     out, page = [], 1
     while True:
         q = f"{BASE}/wp-json/wp/v2/{path}?per_page=100&page={page}"
@@ -264,6 +276,15 @@ PROJECT_IDENTITY = {
     "Ενδεικτικό Χρονοδιάγραμμα": "timeline",
 }
 
+# value widgets of "Ταυτότητα του Έργου" (absent when the field is empty)
+PROJECT_IDENTITY_IDS = {
+    "funding_programme": "e52f664",
+    "final_beneficiary": "313bd91",
+    "implementing_body": "7e141f3",
+    "budget": "de9c74a",
+    "timeline": "4c6ccd6",
+}
+
 THEATRE_GLANCE = [
     ("geophysical_surveys", "Γεωφυσικές Έρευνες", "07910a8", "955266f", "bba19b2"),
     ("expropriations", "Απαλλοτριώσεις", "cd488bb", "16efb2b", "f0bc814"),
@@ -373,11 +394,11 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
     for a in root.select(".elementor-element-ed7af6a a.elementor-button"):
         href = unquote(a["href"]) if a.get("href") else None
         docs.append({"label": text_of(a.select_one(".elementor-button-text")), "url": href, "file": local_upload_path(href) if href else None})
-    identity = {v: "" for v in PROJECT_IDENTITY.values()}
-    id_box = el(root, "45522b1")
-    if id_box:
-        for label, value in heading_pairs(id_box):
-            identity[PROJECT_IDENTITY[label]] = value
+    identity = {}
+    for key, eid in PROJECT_IDENTITY_IDS.items():
+        identity[key] = text_of(el(root, eid).select_one(".elementor-heading-title")) if el(root, eid) else ""
+    status = el(root, "d41f5ed")
+    nxt = el(root, "191facd")
     gallery = []
     for img in root.select(".elementor-widget-image-carousel img"):
         a = img.find_parent("a", href=True)
@@ -401,6 +422,8 @@ def parse_project(soup: BeautifulSoup, wp: dict, money: dict) -> dict:
         "identity": {**identity, "budget_eur": parse_budget(identity["budget"])},
         "physical_object_html": clean_html(phys.select_one(".elementor-widget-container") or phys) if phys else "",
         "purpose_html": clean_html(purpose.select_one(".elementor-widget-container") or purpose) if purpose else "",
+        "status_html": clean_html(status.select_one(".elementor-widget-container") or status) if status else "",
+        "next_step_html": clean_html(nxt.select_one(".elementor-widget-container") or nxt) if nxt else "",
         "wp": {"id": wp["id"], "link": wp["link"], "date": wp["date"], "modified": wp["modified"], "categories": wp.get("categories", []), "money": wp.get("money", [])},
     }
 
@@ -448,9 +471,13 @@ def parse_glossary(soup: BeautifulSoup) -> list[dict]:
 
 # ------------------------------------------------------------------- main
 
-def snapshot(url: str, html: str) -> None:
+def snapshot_path(url: str) -> Path:
     p = urlparse(url).path.strip("/") or "index"
-    dest = MIG / "snapshot" / "pages" / unquote(p) / "index.html"
+    return MIG / "snapshot" / "pages" / unquote(p) / "index.html"
+
+
+def snapshot(url: str, html: str) -> None:
+    dest = snapshot_path(url)
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
 
@@ -536,12 +563,14 @@ def main() -> int:
 
     urls = [p["link"] for p in programs + ergo + theatres + pages] + [f"{BASE}/theatre/"]
     print(f"HTML for {len(urls)} pages…", flush=True)
-    html = fetch_pages(urls)
-    for u, h in html.items():
-        snapshot(u, h)
-
-    # CSS, JS, fonts and images referenced by the pages, under their original paths
-    fetch_assets(html.values())
+    if OFFLINE:
+        html = {u: snapshot_path(u).read_text(encoding="utf-8") for u in urls}
+    else:
+        html = fetch_pages(urls)
+        for u, h in html.items():
+            snapshot(u, h)
+        # CSS, JS, fonts and images referenced by the pages, under their original paths
+        fetch_assets(html.values())
 
     print("Parsing…", flush=True)
     for d in ("programs", "projects", "theatres", "pages"):
@@ -612,6 +641,8 @@ def main() -> int:
         dest = PUBLIC / row["path"].lstrip("/")
         if dest.exists():
             total += dest.stat().st_size
+            continue
+        if OFFLINE:
             continue
         if total > DOWNLOAD_LIMIT_MB * 1024 * 1024:
             problems.append(f"download limit reached; skipped {row['url']}")
