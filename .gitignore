@@ -3,3 +3,4 @@ dist/
 .astro/
 .netlify/
 __pycache__/
+netlify/generated

@@ -17,3 +17,11 @@
   from = "/wp-admin/*"
   to = "/"
   status = 301
+
+# The MCP connector (/mcp/<key>) and the staff upload page (/upload/<key>) are
+# Netlify Functions in netlify/functions. Their secrets are set in the Netlify UI:
+#   GITHUB_TOKEN  fine-grained token with Contents: read & write on this repo
+#   STAFF_KEYS    JSON list of {name, email, key}; see README
+[functions]
+  directory = "netlify/functions"
+  node_bundler = "esbuild"
