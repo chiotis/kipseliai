@@ -33,6 +33,8 @@ Netlify environment variables (Site configuration → Environment variables, sco
   Remove a person's entry to revoke their access.
 - Optional: `CONTENT_BRANCH` (default `main`), `SITE_URL` (default `https://kipseli.eu`).
 
+Netlify project: "kipseli" (team speedly), test URL https://kipseli.netlify.app. After changing environment variables, redeploy so the functions pick them up.
+
 Tests: `npm test` (edits content/ in place; undo with `git checkout content && git clean -fd content public/wp-content/uploads`).
 
 Note: the scrape workflow copies the old WordPress site. Do not run it once staff edit here, or it will overwrite their changes.
