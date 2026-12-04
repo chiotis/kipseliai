@@ -28,6 +28,43 @@
       "file": null
     }
   ],
+  "gallery": [
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/53759458758_eccce04b20_h-rhn4vky4rhw1k2w89vo51mhb08266g5t6jpyjz42hs.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/53759458758_eccce04b20_h.jpg",
+      "alt": "53759458758_eccce04b20_h"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/53759254516_3205ef6503_h-rhn4vlvyybxbvouv4e2rm48rllxje59jiodg192obk.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/53759254516_3205ef6503_h.jpg",
+      "alt": "53759254516_3205ef6503_h"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/DJI_0125-1200x675-1-rhn4vnrnbzzwiws4tew0r3rosdo9tjh06xoezszvz4.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/DJI_0125-1200x675-1.jpg",
+      "alt": "DJI_0125-1200x675"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/279429066_371726448246529_8189998207589009334_n-rhn4vi4m6zs6l90bqcg9c56x82g2jcum65ri45890g.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/279429066_371726448246529_8189998207589009334_n.jpg",
+      "alt": "279429066_371726448246529_8189998207589009334_n"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/DJI_0084-1200x675-1-rhn4vophiu16uiqrnxanblj5drjn18kqj2bwh2yhsw.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/DJI_0084-1200x675-1.jpg",
+      "alt": "DJI_0084-1200x675"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/kassiopi_DSC9943-rhn4vj2gdttgwuyykuuvwmydtgbfr1yciaezlf6uu8.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/kassiopi_DSC9943.jpg",
+      "alt": "kassiopi_DSC9943"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/DJI_0076-1200x675-1-rhn4vql5wi3rhqo1cy3wgl22kjadgms77bmvfmvpgg.jpg",
+      "full": "https://kipseli.eu/wp-content/uploads/2025/02/DJI_0076-1200x675-1.jpg",
+      "alt": "DJI_0076-1200x675"
+    }
+  ],
   "identity": {
     "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
     "final_beneficiary": "ΕΦΑ Πρέβεζας",

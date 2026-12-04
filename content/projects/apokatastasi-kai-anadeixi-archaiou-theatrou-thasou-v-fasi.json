@@ -28,6 +28,28 @@
       "file": null
     }
   ],
+  "gallery": [
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/θεατρου-θασου-1-rg8ocr1g5taokcja5lr8us5rhyuv957s86qop0ohwg.png",
+      "full": "https://kipseli.eu/wp-content/uploads/2024/11/θεατρου-θασου-1.png",
+      "alt": "θεατρου-θασου-1"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/θέατρο-Θάσου-4-rg8ocrzacnbyvyhx045vf9x83cq8gubikbe66an3q8.png",
+      "full": "https://kipseli.eu/wp-content/uploads/2024/11/θέατρο-Θάσου-4.png",
+      "alt": "θέατρο-Θάσου-4"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/θεατρο-Θάσου-3-rg8ocsx4jhd97kgjumkhzroooqllojf8wg1nnklpk0.png",
+      "full": "https://kipseli.eu/wp-content/uploads/2024/11/θεατρο-Θάσου-3.png",
+      "alt": "θεατρο-Θάσου-3"
+    },
+    {
+      "src": "https://kipseli.eu/wp-content/uploads/elementor/thumbs/θεατρο-Θάσου-2-rg8ocussx5ftusdtjndr4r7lvicc3xmpkpcmm4ix7k.png",
+      "full": "https://kipseli.eu/wp-content/uploads/2024/11/θεατρο-Θάσου-2.png",
+      "alt": "θεατρο-Θάσου-2"
+    }
+  ],
   "identity": {
     "funding_programme": "«Ανατολική Μακεδονία - Θράκη» 2021-2027",
     "final_beneficiary": "ΕΦΟΡΕΙΑ ΑΡΧΑΙΟΤΗΤΩΝ ΚΑΒΑΛΑΣ (ΚΑΒΑΛΑ)",
