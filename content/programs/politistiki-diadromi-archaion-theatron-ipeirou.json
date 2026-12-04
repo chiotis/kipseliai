@@ -108,5 +108,15 @@
       3
     ]
   },
-  "home_order": 1
+  "home_order": 1,
+  "map": {
+    "regions": [
+      "prevezis",
+      "artas",
+      "ioanninon",
+      "thesprotias"
+    ],
+    "marker": null,
+    "label": "Πολιτιστική Διαδρομή Αρχαίων Θέατρων Ηπείρου"
+  }
 }

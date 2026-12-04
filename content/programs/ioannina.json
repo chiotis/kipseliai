@@ -83,5 +83,14 @@
       5
     ]
   },
-  "home_order": 13
+  "home_order": 13,
+  "map": {
+    "regions": [],
+    "marker": {
+      "x": 76,
+      "y": 135,
+      "kind": "baa"
+    },
+    "label": "B.A.A. Ιωαννίνων"
+  }
 }

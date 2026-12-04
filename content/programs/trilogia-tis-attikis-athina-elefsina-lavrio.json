@@ -93,5 +93,13 @@
       3
     ]
   },
-  "home_order": 2
+  "home_order": 2,
+  "map": {
+    "regions": [
+      "attikis",
+      "piraeus"
+    ],
+    "marker": null,
+    "label": "Τριλογία της Αττικής - Αθήνα – Ελευσίνα – Λαύριο"
+  }
 }

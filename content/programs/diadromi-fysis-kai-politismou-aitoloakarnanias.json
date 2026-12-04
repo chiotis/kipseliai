@@ -95,5 +95,12 @@
       3
     ]
   },
-  "home_order": 5
+  "home_order": 5,
+  "map": {
+    "regions": [
+      "aitoloakarnania"
+    ],
+    "marker": null,
+    "label": "Διαδρομή Φύσης και Πολιτισμού Αιτωλοακαρνανίας"
+  }
 }

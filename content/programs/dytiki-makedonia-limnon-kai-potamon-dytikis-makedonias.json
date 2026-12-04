@@ -83,5 +83,15 @@
       3
     ]
   },
-  "home_order": 7
+  "home_order": 7,
+  "map": {
+    "regions": [
+      "kastorias",
+      "kozanis",
+      "grevenon",
+      "florinas"
+    ],
+    "marker": null,
+    "label": "O.X.E. Λιμνών και Ποταμών Δυτικής Μακεδονίας"
+  }
 }

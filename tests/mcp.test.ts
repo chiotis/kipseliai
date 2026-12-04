@@ -86,6 +86,26 @@ assert.ok(recent.length >= 6);
 const bad: any = await client.callTool({ name: 'get_project', arguments: { slug: 'nope' } });
 assert.equal(bad.isError, true);
 
+const prog = await call('create_program', {
+  title: 'Β.Α.Α. Λάρισας', category: 'baa', intro_html: 'Νέο πρόγραμμα.', home_position: 2,
+  map_marker: { lat: 39.639, lon: 22.419 }, map_regions: ['larisas'],
+});
+assert.equal(prog.slug, 'vaa-larisas');
+const p2 = await call('get_program', { slug: prog.slug });
+assert.equal(p2.home_order, 2);
+assert.equal(p2.steps.length, 6);
+assert.equal(p2.map.marker.kind, 'baa');
+const second = await call('get_program', { slug: 'trilogia-tis-attikis-athina-elefsina-lavrio' });
+assert.equal(second.home_order, 3, 'others shift down');
+await call('update_program', { slug: 'evia-meta', show_on_home: true, map_regions: ['evoiameta', 'skyros'] });
+assert.equal((await call('get_program', { slug: 'evia-meta' })).home_order, 19);
+const regions = await call('list_map_regions');
+assert.ok(regions.find((r: any) => r.id === 'larisas'));
+const th = await call('create_theatre', { title: 'Αρχαίο θέατρο Αλφα', status_html: '<p>Σε <b>μελέτη</b>.</p>', at_a_glance: { excavations: true } });
+assert.equal(th.slug, 'archaio-theatro-alfa');
+const th2 = await call('get_theatre', { slug: th.slug });
+assert.ok(th2.status_html.includes('Σε μελέτη.') && !th2.status_html.includes('<p>'));
+
 fs.writeFileSync('/tmp/mcp-test-result.json', JSON.stringify({ project: created.slug, theatre: theatres[0].slug, upload: up.path }));
 console.log('all tool checks passed', { project: created.slug, theatre: theatres[0].slug });
 process.exit(0);

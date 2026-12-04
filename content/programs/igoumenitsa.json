@@ -85,5 +85,14 @@
       5
     ]
   },
-  "home_order": 15
+  "home_order": 15,
+  "map": {
+    "regions": [],
+    "marker": {
+      "x": 46,
+      "y": 142,
+      "kind": "baa"
+    },
+    "label": "B.A.A. Ηγουμενίτσας"
+  }
 }

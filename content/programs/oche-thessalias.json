@@ -95,5 +95,15 @@
       3
     ]
   },
-  "home_order": 9
+  "home_order": 9,
+  "map": {
+    "regions": [
+      "karditsas",
+      "trikalon",
+      "magnisias",
+      "larisas"
+    ],
+    "marker": null,
+    "label": "Ο.Χ.Ε. Θεσσαλίας"
+  }
 }

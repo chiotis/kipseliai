@@ -105,5 +105,16 @@
       3
     ]
   },
-  "home_order": 4
+  "home_order": 4,
+  "map": {
+    "regions": [
+      "evros",
+      "dramas",
+      "kavalas",
+      "xanthis",
+      "rodopis"
+    ],
+    "marker": null,
+    "label": "Via Egnatia"
+  }
 }

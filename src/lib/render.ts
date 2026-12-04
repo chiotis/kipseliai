@@ -10,6 +10,7 @@ import * as cheerio from 'cheerio';
 import type { CheerioAPI, Cheerio } from 'cheerio';
 import type { AnyNode } from 'domhandler';
 import { content, type Program, type Project, type Theatre } from './content';
+import { renderMap } from './map';
 
 export const SITE = (process.env.SITE_URL || 'https://kipseli.eu').replace(/\/$/, '');
 const TPL = path.join(process.cwd(), 'src', 'templates');
@@ -279,6 +280,7 @@ export function renderHome(): string {
   const progs = content().programs.filter((p) => p.home_order != null).sort((a, b) => a.home_order! - b.home_order!);
   fillLoop($, $('[data-id="d388ba2"]').first(), progs.map(homeCard));
   // The category filter used WordPress AJAX; on the static site it filters the cards in the page.
+  renderMap($, content().programs);
   const filter = $('[data-id="ba5e480"]').first();
   filter.attr('data-widget_type', 'taxonomy-filter.static');
   $('body').append(`<script>${FILTER_JS}</script>`);

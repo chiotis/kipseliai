@@ -95,5 +95,15 @@
       3
     ]
   },
-  "home_order": 6
+  "home_order": 6,
+  "map": {
+    "regions": [
+      "lasithiou",
+      "irakleiou",
+      "rethimnis",
+      "chanion"
+    ],
+    "marker": null,
+    "label": "Εμβληματικών Διαδρομών / Περιβάλλον και Πολιτισμός της Περιφέρειας Κρήτης"
+  }
 }

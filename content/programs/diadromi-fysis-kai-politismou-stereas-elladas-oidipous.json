@@ -95,5 +95,18 @@
       3
     ]
   },
-  "home_order": 3
+  "home_order": 3,
+  "map": {
+    "regions": [
+      "evoias",
+      "evoiameta",
+      "skyros",
+      "voiotia",
+      "fokida",
+      "evrytanias",
+      "fthiotidas"
+    ],
+    "marker": null,
+    "label": "Διαδρομή Φύσης και Πολιτισμού Στερεάς Ελλάδας - ΟΙΔΙΠΟΥΣ"
+  }
 }

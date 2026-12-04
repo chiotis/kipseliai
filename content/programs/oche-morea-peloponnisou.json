@@ -65,5 +65,10 @@
       3
     ]
   },
-  "home_order": null
+  "home_order": null,
+  "map": {
+    "regions": [],
+    "marker": null,
+    "label": null
+  }
 }

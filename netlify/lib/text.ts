@@ -9,7 +9,7 @@ const GREEK: Record<string, string> = {
 
 /** Greeklish URL slug, in the style WordPress produced for the existing pages. */
 export function slugify(title: string, maxLen = 120): string {
-  let s = title.toLowerCase()
+  let s = title.toLowerCase().replace(/\./g, '')
     .replace(/ου/g, 'ou').replace(/ού/g, 'ou')
     .replace(/αι/g, 'ai').replace(/ει/g, 'ei').replace(/οι/g, 'oi')
     .replace(/μπ/g, 'mp').replace(/ντ/g, 'nt').replace(/γκ/g, 'gk');
@@ -51,4 +51,14 @@ export function safeFileName(name: string): string {
   const ext = (dot > 0 ? name.slice(dot + 1) : 'bin').toLowerCase().replace(/[^a-z0-9]/g, '');
   const clean = base.replace(/[\s_]+/g, '-').replace(/[^\p{L}\p{N}.\-]+/gu, '').replace(/-+/g, '-').replace(/^-|-$/g, '');
   return `${clean || 'file'}.${ext || 'bin'}`;
+}
+
+/**
+ * For the short "status" and "next step" fields, which the original site stored as plain text
+ * with this exact whitespace around it. Tags are dropped; line breaks become <br>.
+ */
+export function statusText(input: string): string {
+  const t = input.replace(/<br\s*\/?>/gi, '\n').replace(/<\/p>\s*<p[^>]*>/gi, '\n').replace(/<[^>]+>/g, '').trim();
+  if (!t) return '';
+  return `\n\t\t\t\t\t\t\t\t\t${escapeHtml(t).replace(/\n+/g, '<br>')}\t\t\t\t\t\t\t\t`;
 }

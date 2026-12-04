@@ -123,5 +123,12 @@
       3
     ]
   },
-  "home_order": null
+  "home_order": null,
+  "map": {
+    "regions": [
+      "evros"
+    ],
+    "marker": null,
+    "label": "Έβρος Μετά"
+  }
 }

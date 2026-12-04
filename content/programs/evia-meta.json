@@ -71,5 +71,12 @@
       3
     ]
   },
-  "home_order": null
+  "home_order": null,
+  "map": {
+    "regions": [
+      "evoiameta"
+    ],
+    "marker": null,
+    "label": "Εύβοια Μετά"
+  }
 }

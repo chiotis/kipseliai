@@ -5,7 +5,8 @@ import { z } from 'zod';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { Program, Project, Theatre, Step, Link } from '../../src/lib/content';
 import type { Author, FileChange, Repo } from './github';
-import { cleanHtml, euro, safeFileName, slugify } from './text';
+import { cleanHtml, euro, safeFileName, slugify, statusText } from './text';
+import { MAP_REGIONS, toMapXY, type ProgramMap } from '../../src/lib/map';
 
 export interface Bundle { programs: Program[]; projects: Project[]; theatres: Theatre[]; funding_programmes: string[] }
 
@@ -91,21 +92,127 @@ export function registerTools(server: McpServer, ctx: Ctx) {
     return ok({ ...p, url: pageUrl('program', slug), step_link_slots: STEP_LINK_SLOTS });
   }));
 
+  const CATEGORY = { oxe: { label: 'O.Χ.Ε.', wp: 3 }, baa: { label: 'Β.Α.Α.', wp: 5 } } as const;
+  const STEP_TITLES = [
+    'Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)',
+    'Πρόσκληση από την Ειδική Υπηρεσία Διαχείρισης (ΕΥΔ) προς τον Χωρικό Φορέα',
+    'Δημόσια Διαβούλευση',
+    'Υποβολή τελικού Στρατηγικού Σχεδίου (Masterplan) από τον Χωρικό Φορέα προς την ΕΥΔ',
+    'Αξιολόγηση και Έγκριση Προγράμματος από την ΕΥΔ',
+    'Προσκλήσεις έργων και δράσεων προς τους Δικαιούχους',
+  ];
+  const regionIds = Object.keys(MAP_REGIONS) as [string, ...string[]];
+  const programFields = {
+    intro_html: optHtml,
+    category: z.enum(['oxe', 'baa']).optional().describe('oxe = Ολοκληρωμένη Χωρική Επένδυση (Ο.Χ.Ε.), baa = Βιώσιμη Αστική Ανάπτυξη (Β.Α.Α.)'),
+    show_on_home: z.boolean().optional().describe('List it on the home page (with its 6-step progress bar).'),
+    home_position: z.number().int().min(1).optional().describe('Place in the home page list, 1 = first. Implies show_on_home.'),
+    map_regions: z.array(z.enum(regionIds)).optional().describe('Regional units coloured on the home page map and linking to this programme. See list_map_regions. [] removes them.'),
+    map_marker: z.union([
+      z.object({ lat: z.number(), lon: z.number() }),
+      z.object({ x: z.number(), y: z.number() }),
+      z.null(),
+    ]).optional().describe('A round city marker on the map, usually for a Β.Α.Α. city: give the city\'s latitude/longitude. null removes it.'),
+    map_marker_color: z.enum(['gold', 'green']).optional().describe('gold = Β.Α.Α., green = Ο.Χ.Ε./Β.Α.Α. (map legend). Default: gold for Β.Α.Α., green for Ο.Χ.Ε.'),
+    map_label: z.string().nullable().optional().describe('Name shown when hovering the map; defaults to the title.'),
+  };
+
+  /** Applies programme fields; returns other programme files that changed (home page order). */
+  async function applyProgram(p: Program, a: any, read: (p: string) => Promise<string | null>): Promise<FileChange[]> {
+    if (a.title != null) p.title = a.title.trim();
+    if (a.intro_html != null) p.intro_html = cleanHtml(a.intro_html);
+    if (a.category) {
+      p.category = a.category;
+      p.category_label = CATEGORY[a.category as 'oxe' | 'baa'].label;
+      if (p.wp) (p.wp as any).categories = [CATEGORY[a.category as 'oxe' | 'baa'].wp];
+    }
+    const map: ProgramMap = p.map ? { ...p.map } : { regions: [], marker: null, label: null };
+    if (a.map_regions) map.regions = [...new Set(a.map_regions as string[])];
+    if (a.map_marker !== undefined) {
+      const m = a.map_marker;
+      const kind = (a.map_marker_color ?? (p.category === 'baa' ? 'gold' : 'green')) === 'gold' ? 'baa' : 'mixed';
+      map.marker = m == null ? null : ('lat' in m ? { ...toMapXY(m.lat, m.lon), kind } : { x: Math.round(m.x), y: Math.round(m.y), kind });
+    } else if (a.map_marker_color && map.marker) map.marker = { ...map.marker, kind: a.map_marker_color === 'gold' ? 'baa' : 'mixed' };
+    if (a.map_label !== undefined) map.label = a.map_label;
+    p.map = map;
+    touch(p);
+    // Home page order: renumber every listed programme 1..n.
+    const out: FileChange[] = [];
+    const wantHome = a.home_position != null ? true : a.show_on_home;
+    if (wantHome === undefined) return out;
+    const others: Program[] = [];
+    for (const b of bundle.programs) {
+      if (b.slug === p.slug) continue;
+      const t = await read(programPath(b.slug));
+      if (t) others.push(JSON.parse(t));
+    }
+    const listed = others.filter((x) => x.home_order != null).sort((x, y) => x.home_order! - y.home_order!);
+    if (wantHome) {
+      const pos = Math.min(Math.max((a.home_position ?? (p.home_order != null ? listed.filter((x) => x.home_order! < p.home_order!).length + 1 : listed.length + 1)) - 1, 0), listed.length);
+      listed.splice(pos, 0, p);
+    } else p.home_order = null;
+    listed.forEach((x, i) => {
+      if (x.home_order !== i + 1) {
+        x.home_order = i + 1;
+        if (x !== p) out.push({ path: programPath(x.slug), content: toJson(x) });
+      }
+    });
+    return out;
+  }
+
   server.registerTool('update_program', {
     title: 'Edit a programme',
-    description: 'Changes a programme\'s title or introduction text. Only the fields you pass change.',
-    inputSchema: { slug: z.string(), title: z.string().min(2).optional(), intro_html: optHtml },
+    description: 'Changes a programme: title, introduction, category, whether and where it is listed on the home page, and how it appears on the home page map. Only the fields you pass change.',
+    inputSchema: { slug: z.string(), title: z.string().min(2).optional(), ...programFields },
     annotations: { destructiveHint: false, idempotentHint: true },
-  }, guard(async ({ slug, title, intro_html }) => {
-    const r = await repo.transact(msg(`Update programme ${slug}`), author, async (read) => {
-      const p = await readJson<Program>(read, programPath(slug), 'programme');
-      if (title != null) p.title = title.trim();
-      if (intro_html != null) p.intro_html = cleanHtml(intro_html);
-      touch(p);
-      return [{ path: programPath(slug), content: toJson(p) }];
+  }, guard(async (a: any) => {
+    const r = await repo.transact(msg(`Update programme ${a.slug}`), author, async (read) => {
+      const p = await readJson<Program>(read, programPath(a.slug), 'programme');
+      const more = await applyProgram(p, a, read);
+      return [{ path: programPath(a.slug), content: toJson(p) }, ...more];
     });
-    return ok({ message: LIVE, url: pageUrl('program', slug), commit: r.url });
+    return ok({ message: LIVE, url: pageUrl('program', a.slug), home: site + '/', commit: r.url });
   }));
+
+  server.registerTool('create_program', {
+    title: 'Add a programme',
+    description: 'Adds a new programme (Ο.Χ.Ε. or Β.Α.Α.) with the standard 6 steps, all pending. It is listed on the home page (at the end unless home_position is given) and can be shown on the map with map_regions and/or map_marker. Then use update_program_step and create_project.',
+    inputSchema: {
+      ...programFields,
+      title: z.string().min(2),
+      category: z.enum(['oxe', 'baa']),
+      slug: z.string().regex(/^[a-z0-9-]+$/).optional().describe('Leave empty to build one from the title'),
+    },
+    annotations: { destructiveHint: false },
+  }, guard(async (a: any) => {
+    let slug = a.slug || slugify(a.title, 80);
+    const r = await repo.transact(msg(`Add programme ${a.title}`), author, async (read) => {
+      let s = slug, i = 2;
+      while ((await read(programPath(s))) != null) s = `${slug}-${i++}`;
+      slug = s;
+      const now = new Date().toISOString().slice(0, 19);
+      const id = Number(String(Date.now()).slice(-8));
+      const p: Program = {
+        id, slug, title: a.title.trim(), category: a.category, category_label: CATEGORY[a.category as 'oxe' | 'baa'].label,
+        intro_html: '', projects: [], home_order: null,
+        steps: STEP_KEYS.map((key, n) => ({ n: n + 1, key, title: STEP_TITLES[n], status: 'pending', note: null, links: [] })),
+        wp: { id, link: pageUrl('program', slug), date: now, modified: now, categories: [CATEGORY[a.category as 'oxe' | 'baa'].wp] },
+        map: { regions: [], marker: null, label: null },
+      };
+      const more = await applyProgram(p, { ...a, title: undefined, show_on_home: a.show_on_home ?? true }, read);
+      return [{ path: programPath(slug), content: toJson(p) }, ...more];
+    });
+    return ok({ message: LIVE, slug, url: pageUrl('program', slug), commit: r.url });
+  }));
+
+  server.registerTool('list_map_regions', {
+    title: 'Map areas',
+    description: 'The regional units that can be coloured on the home page map, with the programme(s) currently using each.',
+    inputSchema: {},
+    annotations: { readOnlyHint: true },
+  }, guard(async () => ok(Object.entries(MAP_REGIONS).map(([id, name]) => ({
+    id, name, programs: bundle.programs.filter((p) => p.map?.regions.includes(id)).map((p) => p.slug),
+  })))));
 
   server.registerTool('update_program_step', {
     title: 'Update a programme step',
@@ -200,8 +307,8 @@ export function registerTools(server: McpServer, ctx: Ctx) {
     timeline: z.string().optional().describe('Χρονοδιάγραμμα'),
     physical_object_html: optHtml.describe('Φυσικό Αντικείμενο'),
     purpose_html: optHtml.describe('Σκοπιμότητα'),
-    status_html: optHtml.describe('Το Στίγμα (current status)'),
-    next_step_html: optHtml.describe('Το Επόμενο Βήμα'),
+    status_html: z.string().optional().describe('Το Στίγμα (current status): one or two plain sentences. Empty removes it.'),
+    next_step_html: z.string().optional().describe('Το Επόμενο Βήμα: one or two plain sentences. Empty removes it.'),
     call_for_proposals_url: z.string().nullable().optional().describe('Document for the "Πρόσκληση Υποβολής Προτάσεων" button; null removes it.'),
     inclusion_decision_url: z.string().nullable().optional().describe('Document for the "Πράξη Ένταξης" button; null removes it.'),
     gallery: z.array(z.object({ src: z.string(), alt: z.string().optional() })).optional().describe('Replaces the photo gallery. Images as /wp-content/uploads/... paths or URLs.'),
@@ -222,9 +329,8 @@ export function registerTools(server: McpServer, ctx: Ctx) {
       const unknown = e.funding_programme_terms.filter((t) => !bundle.funding_programmes.includes(t));
       if (unknown.length) notes.push(`New funding tag(s), not used before: ${unknown.join(', ')}. Known tags: ${bundle.funding_programmes.join(' | ')}`);
     }
-    for (const k of ['physical_object_html', 'purpose_html', 'status_html', 'next_step_html'] as const) {
-      if (a[k] != null) (e as any)[k] = cleanHtml(a[k]);
-    }
+    for (const k of ['physical_object_html', 'purpose_html'] as const) if (a[k] != null) e[k] = cleanHtml(a[k]);
+    for (const k of ['status_html', 'next_step_html'] as const) if (a[k] != null) e[k] = statusText(a[k]);
     for (const [k, label] of Object.entries(DOC_LABELS)) {
       if (a[k] === undefined) continue;
       e.documents = e.documents.filter((d) => d.label !== label);
@@ -343,7 +449,8 @@ export function registerTools(server: McpServer, ctx: Ctx) {
         geophysical_surveys: z.boolean().optional(), expropriations: z.boolean().optional(), excavations: z.boolean().optional(),
         restoration_studies: z.boolean().optional(), restoration_works: z.boolean().optional(),
       }).optional().describe('Με μια ματιά: γεωφυσικές έρευνες, απαλλοτριώσεις, ανασκαφές, μελέτες αποκατάστασης, έργα αποκατάστασης.'),
-      status_html: optHtml, next_step_html: optHtml,
+      status_html: z.string().optional().describe('Current status, plain text'),
+      next_step_html: z.string().optional().describe('Next step, plain text'),
       more_info_url: z.string().nullable().optional(),
     },
     annotations: { destructiveHint: false, idempotentHint: true },
@@ -352,13 +459,48 @@ export function registerTools(server: McpServer, ctx: Ctx) {
       const t = await readJson<Theatre>(read, theatrePath(a.slug), 'theatre');
       if (a.title != null) t.title = a.title.trim();
       if (a.at_a_glance) Object.assign(t.at_a_glance, a.at_a_glance);
-      if (a.status_html != null) t.status_html = cleanHtml(a.status_html);
-      if (a.next_step_html != null) t.next_step_html = cleanHtml(a.next_step_html);
+      if (a.status_html != null) t.status_html = statusText(a.status_html);
+      if (a.next_step_html != null) t.next_step_html = statusText(a.next_step_html);
       if (a.more_info_url !== undefined) t.more_info_url = a.more_info_url ? toLink(site, a.more_info_url).url : null;
       touch(t);
       return [{ path: theatrePath(a.slug), content: toJson(t) }];
     });
     return ok({ message: LIVE, url: pageUrl('theatre', a.slug), commit: r.url });
+  }));
+
+  server.registerTool('create_theatre', {
+    title: 'Add an ancient theatre',
+    description: 'Adds an ancient theatre page. It joins the alphabetical theatre list automatically.',
+    inputSchema: {
+      title: z.string().min(2).describe('e.g. "Αρχαίο θέατρο Κασσώπης"'),
+      slug: z.string().regex(/^[a-z0-9-]+$/).optional(),
+      at_a_glance: z.object({
+        geophysical_surveys: z.boolean().optional(), expropriations: z.boolean().optional(), excavations: z.boolean().optional(),
+        restoration_studies: z.boolean().optional(), restoration_works: z.boolean().optional(),
+      }).optional(),
+      status_html: z.string().optional().describe('Current status, plain text'),
+      next_step_html: z.string().optional().describe('Next step, plain text'),
+      more_info_url: z.string().optional(),
+    },
+    annotations: { destructiveHint: false },
+  }, guard(async (a: any) => {
+    let slug = a.slug || slugify(a.title, 80);
+    const r = await repo.transact(msg(`Add theatre ${a.title}`), author, async (read) => {
+      let s = slug, i = 2;
+      while ((await read(theatrePath(s))) != null) s = `${slug}-${i++}`;
+      slug = s;
+      const now = new Date().toISOString().slice(0, 19);
+      const id = Number(String(Date.now()).slice(-8));
+      const t: Theatre = {
+        id, slug, title: a.title.trim(),
+        at_a_glance: { geophysical_surveys: false, expropriations: false, excavations: false, restoration_studies: false, restoration_works: false, ...(a.at_a_glance || {}) },
+        status_html: statusText(a.status_html || ''), next_step_html: statusText(a.next_step_html || ''),
+        more_info_url: a.more_info_url ? toLink(site, a.more_info_url).url : null,
+        wp: { id, link: pageUrl('theatre', slug), date: now, modified: now },
+      };
+      return [{ path: theatrePath(slug), content: toJson(t) }];
+    });
+    return ok({ message: LIVE, slug, url: pageUrl('theatre', slug), commit: r.url });
   }));
 
   // ---------------------------------------------------------------- files

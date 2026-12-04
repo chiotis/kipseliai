@@ -1,6 +1,7 @@
 // Loads the JSON content that the site is built from (content/*).
 import fs from 'node:fs';
 import path from 'node:path';
+import type { ProgramMap } from './map';
 
 const ROOT = process.cwd();
 const dir = (d: string) => path.join(ROOT, 'content', d);
@@ -17,6 +18,7 @@ export interface Step { n: number; key: string; title: string; status: 'done' | 
 export interface Program {
   id: number; slug: string; title: string; category: string | null; category_label: string;
   intro_html: string; steps: Step[]; projects: string[]; home_order: number | null;
+  map?: ProgramMap | null;
   wp: { id: number; link: string; date: string; modified: string; categories: number[] };
 }
 export interface Project {

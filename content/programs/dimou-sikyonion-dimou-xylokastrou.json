@@ -85,5 +85,12 @@
       3
     ]
   },
-  "home_order": 8
+  "home_order": 8,
+  "map": {
+    "regions": [
+      "korinthia"
+    ],
+    "marker": null,
+    "label": "Ο.Χ.Ε. Δήμου Σικυωνίων - Δήμου Ξυλοκάστρου – Ευρωστίνης"
+  }
 }

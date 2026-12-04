@@ -83,5 +83,14 @@
       3
     ]
   },
-  "home_order": 17
+  "home_order": 17,
+  "map": {
+    "regions": [],
+    "marker": {
+      "x": 99,
+      "y": 215,
+      "kind": "mixed"
+    },
+    "label": "Ο.Χ.Ε. Μεσολογγιου - Ξηρομεριου"
+  }
 }
