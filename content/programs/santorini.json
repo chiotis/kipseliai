@@ -12,7 +12,7 @@
       "n": 1,
       "key": "masterplan",
       "title": "Εκπόνηση Στρατηγικού Σχεδιασμού (Masterplan)",
-      "status": "pending",
+      "status": "done",
       "note": null,
       "links": []
     },
@@ -61,7 +61,7 @@
     "id": 79094947,
     "link": "https://kipseli.eu/program/santorini/",
     "date": "2026-12-05T13:58:14",
-    "modified": "2026-12-05T13:58:14",
+    "modified": "2026-12-05T13:58:28",
     "categories": [
       5
     ]
