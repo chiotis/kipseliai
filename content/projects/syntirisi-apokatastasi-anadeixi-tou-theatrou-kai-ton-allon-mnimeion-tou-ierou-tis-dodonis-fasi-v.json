@@ -8,9 +8,9 @@
   ],
   "stages": {
     "maturation": true,
-    "inclusion": false,
+    "inclusion": true,
     "tender": false,
-    "works": false,
+    "works": true,
     "completion": false
   },
   "maturation_checks": {
@@ -26,6 +26,11 @@
       "label": "Πρόσκληση Υποβολής Προτάσεων",
       "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
       "file": null
+    },
+    {
+      "label": "Πράξη Ένταξης",
+      "url": "https://diavgeia.gov.gr/doc/ΡΛΖ37Λ9-ΕΙ8?inline=true",
+      "file": null
     }
   ],
   "gallery": [],
@@ -33,19 +38,19 @@
     "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
     "final_beneficiary": "ΕΦΑ Ιωαννίνων",
     "implementing_body": "ΕΦΑ Ιωαννίνων",
-    "budget": "€4,000,000.00",
-    "timeline": "2024-2029",
-    "budget_eur": 4000000.0
+    "budget": "€4,170,000.00",
+    "timeline": "2025-2029",
+    "budget_eur": 4170000
   },
   "physical_object_html": "\n<p>Συνέχιση των εργασιών συντήρησης και αποκατάστασης στη μεσαία ζώνη του αρχαίου θεάτρου. Μετά την ολοκλήρωση των εργασιών στην κάτω ζώνη (ΕΣΠΑ 2014-2020), οι εργασίες θα επεκταθούν στη μεσαία ζώνη του κοίλου του θεάτρου.</p>\n",
   "purpose_html": "\n<p>Υπό Διαμόρφωση</p>\n",
-  "status_html": "",
-  "next_step_html": "",
+  "status_html": "\n\t\t\t\t\t\t\t\t\tΕντάχθηκε στις 27/06/2025 με 4.170.000 €. Έχει υλοποιηθεί το 40% του φυσικού αντικειμένου.\t\t\t\t\t\t\t\t",
+  "next_step_html": "\n\t\t\t\t\t\t\t\t\tΟλοκλήρωση εργασιών αποκατάστασης έως τα τέλη του 2029.\t\t\t\t\t\t\t\t",
   "wp": {
     "id": 690,
     "link": "https://kipseli.eu/ergo/syntirisi-apokatastasi-anadeixi-tou-theatrou-kai-ton-allon-mnimeion-tou-ierou-tis-dodonis-fasi-v/",
     "date": "2025-02-18T11:31:03",
-    "modified": "2025-06-03T08:05:40",
+    "modified": "2026-12-05T13:35:26",
     "categories": [
       3,
       27
