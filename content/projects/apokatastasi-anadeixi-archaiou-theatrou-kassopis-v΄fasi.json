@@ -8,9 +8,9 @@
   ],
   "stages": {
     "maturation": true,
-    "inclusion": false,
+    "inclusion": true,
     "tender": false,
-    "works": false,
+    "works": true,
     "completion": false
   },
   "maturation_checks": {
@@ -25,6 +25,11 @@
     {
       "label": "Πρόσκληση Υποβολής Προτάσεων",
       "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
+      "file": null
+    },
+    {
+      "label": "Πράξη Ένταξης",
+      "url": "https://diavgeia.gov.gr/doc/9Ω6Ω7Λ9-Π5Ν?inline=true",
       "file": null
     }
   ],
@@ -69,19 +74,19 @@
     "funding_programme": "ΟΧΕ ΗΠΕΙΡΟΥ",
     "final_beneficiary": "ΕΦΑ Πρέβεζας",
     "implementing_body": "ΕΦΑ Πρέβεζας",
-    "budget": "€4,000,000.00",
-    "timeline": "2024-2029",
-    "budget_eur": 4000000.0
+    "budget": "€2,000,000.00",
+    "timeline": "2026-2029",
+    "budget_eur": 2000000
   },
   "physical_object_html": "\n<p>Εργασίες αποκατάστασης και ανάδειξης στον αρχαιολογικό χώρο Κασσώπης</p>\n<p>Β’ φάση εργασιών αποκατάστασης και ανάδειξης του Αρχαίου Θεάτρου της Κασσώπης σύμφωνα με τις εγκεκριμένες από το ΚΑΣ μελέτες.</p>\n",
   "purpose_html": "\n<p>Υπό Διαμόρφωση</p>\n",
-  "status_html": "",
-  "next_step_html": "",
+  "status_html": "\n\t\t\t\t\t\t\t\t\tΕντάχθηκε στις 02/06/2026 με 2.000.000 €. Οι εργασίες ξεκίνησαν με τις πρώτες προσλήψεις.\t\t\t\t\t\t\t\t",
+  "next_step_html": "\n\t\t\t\t\t\t\t\t\tΟλοκλήρωση εργασιών αποκατάστασης.\t\t\t\t\t\t\t\t",
   "wp": {
     "id": 692,
     "link": "https://kipseli.eu/ergo/apokatastasi-anadeixi-archaiou-theatrou-kassopis-v%ce%84fasi/",
     "date": "2025-02-18T11:38:46",
-    "modified": "2026-01-14T13:53:08",
+    "modified": "2026-12-05T13:35:29",
     "categories": [
       3,
       27
