@@ -8,7 +8,7 @@
   ],
   "stages": {
     "maturation": true,
-    "inclusion": false,
+    "inclusion": true,
     "tender": false,
     "works": false,
     "completion": false
@@ -26,6 +26,11 @@
       "label": "Πρόσκληση Υποβολής Προτάσεων",
       "url": "https://diavgeia.gov.gr/doc/6Τ5Τ7Λ9-35Ρ?inline=true",
       "file": null
+    },
+    {
+      "label": "Πράξη Ένταξης",
+      "url": "https://diavgeia.gov.gr/doc/Ψ9Ε87Λ9-Ω63?inline=true",
+      "file": null
     }
   ],
   "gallery": [],
@@ -34,18 +39,18 @@
     "final_beneficiary": "ΕΦΑ Πρέβεζας",
     "implementing_body": "ΕΦΑ Πρέβεζας",
     "budget": "€500,000.00",
-    "timeline": "2024-2026",
-    "budget_eur": 500000.0
+    "timeline": "2026-2028",
+    "budget_eur": 500000
   },
   "physical_object_html": "\n<p>Δημιουργία Διαδρομών εντός του Αρχαιολογικού χώρου και ανάδειξη και ενοποίηση των σημαντικών μνημείων. Οι διαδρομές θα πρέπει να έχουν υψηλές προδιαγραφές προσβασιμότητας και αισθητικής με βάση τα διεθνή πρότυπα.</p>\n",
   "purpose_html": "\n<p>Υπό Διαμόρφωση</p>\n",
-  "status_html": "",
-  "next_step_html": "",
+  "status_html": "\n\t\t\t\t\t\t\t\t\tΕντάχθηκε στις 19/05/2026 η Α1΄ Φάση, με 500.000 €. Ο διαγωνισμός γίνεται μέσα στον Δεκέμβριο.\t\t\t\t\t\t\t\t",
+  "next_step_html": "\n\t\t\t\t\t\t\t\t\tΑνάδειξη αναδόχου και έναρξη εργασιών.\t\t\t\t\t\t\t\t",
   "wp": {
     "id": 689,
     "link": "https://kipseli.eu/ergo/dimiourgia-diadromon-entos-archaiologikou-chorou-nikopolis/",
     "date": "2025-02-18T11:29:14",
-    "modified": "2026-01-27T11:39:05",
+    "modified": "2026-12-05T13:35:24",
     "categories": [
       3,
       27
