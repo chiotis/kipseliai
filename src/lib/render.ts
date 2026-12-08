@@ -52,7 +52,25 @@ function fillHead($: CheerioAPI, title: string, pathName: string) {
 }
 
 const doc = (name: string) => cheerio.load(template(name), { decodeEntities: false } as any);
-const out = ($: CheerioAPI) => '<!DOCTYPE html>\n' + $.html().replace(/^<!DOCTYPE html>\s*/i, '');
+const out = ($: CheerioAPI) => {
+  addFooterLinks($);
+  return '<!DOCTYPE html>\n' + $.html().replace(/^<!DOCTYPE html>\s*/i, '');
+};
+
+/** Extra footer buttons, shown next to «Γλωσσάρι» on every page (same Elementor button style). */
+const FOOTER_LINKS = [{ href: '/epes-2028-2034/', label: 'ΕΠΕΣ 2028–2034' }];
+function addFooterLinks($: CheerioAPI) {
+  const wrap = $('footer [data-id="f45836d"] .elementor-button-wrapper').first();
+  const first = wrap.children('a.elementor-button').first();
+  if (!first.length || wrap.attr('data-extra-links')) return;
+  wrap.attr('data-extra-links', '1').attr('style', 'display:flex;flex-wrap:wrap;gap:8px');
+  for (const l of FOOTER_LINKS) {
+    const a = first.clone();
+    a.attr('href', l.href);
+    a.find('.elementor-button-text').text(l.label);
+    wrap.append(a);
+  }
+}
 
 function fillLoop($: CheerioAPI, loopWidget: Scope, cards: string[]) {
   if (!cards.length) {
@@ -292,5 +310,109 @@ bs.forEach(b=>b.addEventListener('click',e=>{e.preventDefault();bs.forEach(x=>x.
 
 export function renderStatic(name: string): string {
   const $ = doc(name);
+  return out($);
+}
+
+// ------------------------------------------------------------------ ΕΠΕΣ 2028–2034
+// A page of its own (content/pages/epes-2028-2034.json) inside the Γλωσσάρι page frame.
+
+type Tone = 'ok' | 'wait' | 'hot' | null;
+interface EpesOrg {
+  region_code?: string; name: string; contact: string; status: { tone: Tone; text: string };
+  proposals: { title: string; text: string }[]; extra?: { title: string; items: string[] };
+  documents?: { label: string; url: string }[];
+}
+export interface EpesPage {
+  title: string; heading: string; lead: string; frame: string; updated: string;
+  regions: EpesOrg[]; bodies: EpesOrg[];
+  policy_papers: {
+    title: string; document: { label: string; url: string } | null;
+    action_codes: { code: string; text: string }[];
+    rows: { ministry: string; mentions: string; actions: string; relevance: { tone: Tone; text: string } }[];
+  };
+  pending: string[];
+}
+
+const esc = (v: unknown) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
+const pill = (s: { tone: Tone; text: string }) => `<span class="epes-st epes-${esc(s.tone || 'none')}">${esc(s.text)}</span>`;
+
+const EPES_CSS = `<style>
+.epes{--ink:#182227;--mut:#546E7A;--line:#E5E8EC;--paper:#F6F8FB;--navy:#25384F;--ok:#009253;--wait:#9A6400;--acc:#FFAB00;color:var(--ink);font-family:Manrope,sans-serif;font-size:16px;line-height:1.6;width:100%}
+.epes *{box-sizing:border-box}
+.epes h2{font-size:26px;line-height:1.2;margin:36px 0 14px;color:var(--navy)}
+.epes h3{font-size:19px;line-height:1.3;margin:4px 0 0}
+.epes h4{font-size:17px;margin:18px 0 8px}
+.epes .epes-lead{font-size:18px;color:var(--mut);max-width:70ch;margin:0 0 18px}
+.epes .epes-frame{border-left:4px solid var(--acc);padding:6px 0 6px 16px;margin:0 0 22px;max-width:80ch}
+.epes .epes-stats{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 8px}
+.epes .epes-stat{background:var(--paper);border:1px solid var(--line);padding:12px 18px;border-radius:8px}
+.epes .epes-stat b{display:block;font-size:28px;line-height:1.1;color:var(--navy)}
+.epes .epes-stat span{font-size:14px;color:var(--mut)}
+.epes .epes-note{font-size:14px;color:var(--mut)}
+.epes .epes-cards{display:grid;gap:12px}
+.epes details{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:8px;padding:0 20px}
+.epes summary{list-style:none;cursor:pointer;padding:16px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:start}
+.epes summary::-webkit-details-marker{display:none}
+.epes summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.epes .epes-kind{font-size:13px;font-weight:700;color:var(--mut)}
+.epes .epes-sum{grid-column:1/-1;color:var(--mut);font-size:15px}
+.epes .epes-st{font-size:13px;font-weight:700;padding:4px 12px;border-radius:999px;white-space:nowrap;border:1.5px solid currentColor;color:var(--mut)}
+.epes .epes-ok{color:var(--ok)}.epes .epes-wait{color:var(--wait)}.epes .epes-hot{color:#B4552F}
+.epes .epes-body{padding:0 0 18px;border-top:1px solid var(--line)}
+.epes dl{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr);gap:10px 18px;margin:16px 0}
+.epes dt{font-weight:700;font-size:15px}.epes dd{margin:0}
+.epes ul{margin:0;padding-left:20px}.epes li{margin:4px 0}
+.epes .epes-docs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.epes .epes-docs a{font-size:14px;padding:7px 12px;border-radius:6px;border:1px solid var(--line);text-decoration:none;color:var(--navy);background:var(--paper)}
+.epes .epes-scroll{overflow-x:auto}
+.epes table{width:100%;border-collapse:collapse;font-size:15px;margin:0}
+.epes th{text-align:left;font-size:13px;color:var(--mut);font-weight:700;padding:8px 10px;border-bottom:2px solid var(--ink);background:none}
+.epes td{padding:8px 10px;border:0;border-bottom:1px solid var(--line);vertical-align:top;background:none}
+.epes .epes-pend{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px 22px;margin-top:32px}
+.epes .epes-pend h3{margin-bottom:8px}
+@media(max-width:700px){.epes dl{grid-template-columns:1fr;gap:2px}.epes dd{margin-bottom:8px}.epes summary{grid-template-columns:1fr}
+.epes table.epes-stack thead{display:none}.epes table.epes-stack tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.epes table.epes-stack td{display:block;border:0;padding:3px 0}
+.epes table.epes-stack td::before{content:attr(data-l);display:block;font-size:12px;font-weight:700;color:var(--mut)}}
+</style>`;
+
+function epesCard(o: EpesOrg, kind: string): string {
+  const docs = o.documents?.length
+    ? `<div class="epes-docs">${o.documents.map((d) => `<a href="${esc(localUrl(d.url))}" target="_blank" rel="noopener">${esc(d.label)} (PDF) ↓</a>`).join('')}</div>`
+    : '';
+  const extra = o.extra ? `<h4>${esc(o.extra.title)}</h4><ul>${o.extra.items.map((i) => `<li>${esc(i)}</li>`).join('')}</ul>` : '';
+  return `<details><summary><div><div class="epes-kind">${esc(kind)}</div><h3>${esc(o.name)}</h3></div>${pill(o.status)}<div class="epes-sum">${o.proposals.map((p) => esc(p.title)).join(' · ')}</div></summary>`
+    + `<div class="epes-body"><dl>${o.proposals.map((p) => `<dt>${esc(p.title)}</dt><dd>${esc(p.text)}</dd>`).join('')}</dl>${extra}${docs}</div></details>`;
+}
+
+export function epesHtml(e: EpesPage): string {
+  const sent = e.regions.filter((r) => r.status.tone === 'ok').length;
+  const count = [...e.regions, ...e.bodies].reduce((a, o) => a + o.proposals.length, 0);
+  const pp = e.policy_papers;
+  const cols = ['Υπουργείο', 'Τι αναφέρει το Policy Paper', 'Δράση ΔΙΑΖΩΜΑΤΟΣ', 'Βαθμός'];
+  return `<div class="epes">${EPES_CSS}
+<p class="epes-lead">${esc(e.lead)}</p>
+<div class="epes-stats"><div class="epes-stat"><b>${sent}/${e.regions.length}</b><span>Περιφέρειες με πρόταση</span></div><div class="epes-stat"><b>${e.bodies.length}</b><span>Υπουργεία και φορείς</span></div><div class="epes-stat"><b>${count}</b><span>προτάσεις</span></div></div>
+<p class="epes-note">Τελευταία ενημέρωση: ${esc(e.updated)}</p>
+<p class="epes-frame">${esc(e.frame)}</p>
+<h2>Περιφέρειες</h2><div class="epes-cards">${e.regions.map((r) => epesCard(r, 'Περιφέρεια · ' + r.contact)).join('')}</div>
+<h2>Υπουργεία και φορείς</h2><div class="epes-cards">${e.bodies.map((b) => epesCard(b, b.contact)).join('')}</div>
+<h2>${esc(pp.title)}</h2>
+${pp.document ? `<div class="epes-docs"><a href="${esc(localUrl(pp.document.url))}" target="_blank" rel="noopener">${esc(pp.document.label)} (PDF) ↓</a></div>` : ''}
+<p class="epes-note" style="margin:12px 0 6px">Κωδικοί δράσεων ΔΙΑΖΩΜΑΤΟΣ: ${pp.action_codes.map((c) => `<b>${esc(c.code)}</b> ${esc(c.text)}`).join(' · ')}</p>
+<div class="epes-scroll"><table class="epes-stack"><thead><tr>${cols.map((c) => `<th>${c}</th>`).join('')}</tr></thead><tbody>${pp.rows.map((r) => `<tr><td data-l="${cols[0]}"><b>${esc(r.ministry)}</b></td><td data-l="${cols[1]}">${esc(r.mentions)}</td><td data-l="${cols[2]}">${esc(r.actions)}</td><td data-l="${cols[3]}">${r.relevance.tone ? pill(r.relevance) : esc(r.relevance.text)}</td></tr>`).join('')}</tbody></table></div>
+<div class="epes-pend"><h3>Ανοιχτές εκκρεμότητες ΕΠΕΣ 2028–34</h3><ul>${e.pending.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></div>
+</div>`;
+}
+
+export function renderEpes(): string {
+  const e = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'pages', 'epes-2028-2034.json'), 'utf8')) as EpesPage;
+  const $ = doc('glossari.html');
+  fillHead($, e.title, '/epes-2028-2034/');
+  const root = $('[data-elementor-type="single-page"]').first();
+  setText(root, '9fe7026', e.heading);
+  setHtml(root, 'e6679a7', epesHtml(e));
+  for (const sel of ['meta[name="dc.description"]', 'meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) $(sel).attr('content', e.lead);
+  $('link[rel="shortlink"], link[rel="alternate"][type="application/json"]').remove();
+  $('body').removeClass('page-id-1091');
   return out($);
 }
